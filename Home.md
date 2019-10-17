@@ -12,9 +12,15 @@ Image Analysis for the Classification of Brain Tumor Location on MR Images
 
 ***
 
+* **Advisor:** [Faris Serdar Taşel](mailto:fst@cankaya.edu.tr)
+* **Co-Advisor:** [Roya Choupani](mailto:roya@cankaya.edu.tr)
+
+***
+
 ### Contents
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Project-Work-Plan)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Literature-Review)
 * [Website](https://google.com)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Software-Requirements-Specification)  
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Software-Design-Document)
+
