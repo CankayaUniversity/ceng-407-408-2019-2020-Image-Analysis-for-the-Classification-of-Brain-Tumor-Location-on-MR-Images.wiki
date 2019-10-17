@@ -1,6 +1,8 @@
 ### Welcome to the wiki page of our senior project!
 ### Project
-Image Analysis for the Classification of Brain Tumor Location on MR Images
+**Image Analysis for the Classification of Brain Tumor Location on MR Images**  
+During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging system. Accurate detection of brain tumor plays a vital role in the diagnosis of tumor.  
+This project aims to develop a program which analysis and recognize the Magnetic Resonance Images of patient under consideration by using image processing and define location of tumor. With using this program, patient can get information about their MRI and disease.
 
 ***
 
