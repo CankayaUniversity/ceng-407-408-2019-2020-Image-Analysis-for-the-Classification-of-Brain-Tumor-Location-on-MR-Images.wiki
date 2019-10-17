@@ -7,7 +7,7 @@ Image Analysis for the Classification of Brain Tumor Location on MR Images
 ### Team Members
 * Deniz Yıldız [<c1511066@student.cankaya.edu.tr>](mailto:c1511066@student.cankaya.edu.tr)
 * Nisan Çandır [<c1611010@student.cankaya.edu.tr>](mailto:c1611010@student.cankaya.edu.tr)
-* Kevser Sürgüveç [<c1411064@student.cankaya.edu.tr>](mailto:c1411055@student.cankaya.edu.tr)
+* Kevser Sürgüveç [<c1411055@student.cankaya.edu.tr>](mailto:c1411055@student.cankaya.edu.tr)
 * Ece Yılmaz [<c1611064@student.cankaya.edu.tr>](mailto:c1611064@student.cankaya.edu.tr)
 
 ***
