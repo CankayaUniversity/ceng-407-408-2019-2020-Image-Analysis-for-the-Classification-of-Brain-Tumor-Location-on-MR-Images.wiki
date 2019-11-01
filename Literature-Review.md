@@ -48,12 +48,87 @@ Step1: Randomly select ‘c’ cluster centres
 Step2: Calculate the distance between each data point and cluster centres. Step3: Assign the data point to the cluster centre whose distance from the cluster centre is minimum of all the    cluster centres.
 Step4: Recalculate the new cluster centre using 
 
+![rs1](https://user-images.githubusercontent.com/40786928/68040277-144ce100-fcdf-11e9-890c-f4816ab53418.png)
+Where ‘Ci’ represents the number of data points in ith cluster.
+ Step5: Recalculate the distance between each data point and newly obtained cluster centres.
+ Step6: If no data point was reassigned then stop, otherwise repeat from step 3. K-means algorithm is fast, robust and easier to understand. It also gives better result when data set are well separated from each other. But, if there are 2 highly overlapping data then k-means will not be able to resolve that there are 2 clusters. [11]
+-Fuzzy C-Means: FCM clustering is an unsupervised method for the data analysis. This algorithm assigns membership to each data point corresponding to each cluster centre on the basis of distance between the cluster centre and the data point. The data point near to the cluster centre has more membership towards the particular centre. Generally, the summation of membership of each data point should be equal to one. [11]
+Algorithmic steps for fuzzy C-means clustering:    
+ Let X = {x1, x2, x3, ....xn}be the set of data points and
+ V = { v1, v2, v3, ....vc}be the set of cluster centres. 
+Step1: Randomly select ‘c’ cluster centres 
+Step2: Calculate the fuzzy membership ‘µij’ using the equation
+![rs2](https://user-images.githubusercontent.com/40786928/68040287-1878fe80-fcdf-11e9-89f3-cfff8054b4d6.png)
+
+Step3: Compute the fuzzy centres ‘vj’ using
+![rs3](https://user-images.githubusercontent.com/40786928/68040294-1ca51c00-fcdf-11e9-890d-8618aeb68f97.png)
+Step4: Repeat step2 and step3 until the minimum ‘J’ value is achieved or
+![rs4](https://user-images.githubusercontent.com/40786928/68040303-2038a300-fcdf-11e9-81f0-8bfdb163b519.png)
+where;
+![rs5](https://user-images.githubusercontent.com/40786928/68040309-23cc2a00-fcdf-11e9-8bed-3eaa19132548.png)
+![rs5 2](https://user-images.githubusercontent.com/40786928/68040312-275fb100-fcdf-11e9-8b13-34f818c34ea8.png)
+
+ 
+The first loop of the algorithm calculates membership values for the data points in clusters and the second loop recalculates the cluster centres using these membership values. When the cluster centre stabilizes the algorithm ends. The FCM algorithm gives best result for overlapped data set and also gives better result than k-means algorithm. Here, the data point can belong to more than one cluster centre.
+The main drawback of FCM is
+ 1) the sum of membership value of a data point xi in all the clusters must be one but the outlier points has more membership value. So, the algorithm has difficulty in handling outlier points.
+ 2) Due to the influence of all the data members, the cluster centres tend to move towards the centre of all the data points [22] . It only considers image intensity thereby producing unsatisfactory results in noisy images [Hall et al. (1992)]. A bunch of algorithms are proposed to make FCM robust against noise and in homogeneity but it’s still not perfect.
+                          -> Adaptive fuzzy clustering :
+The adaptive fuzzy clustering algorithm [22] is a modified version of standard FCM. The membership values in this method are calculated using Equation:
+![rs6](https://user-images.githubusercontent.com/40786928/68040581-a9e87080-fcdf-11e9-8fca-99b14000703d.png)
+
+This algorithm is efficient in handling data with outlier points. In comparison with FCM algorithm it gives very low membership for outlier points [22].
+Artificial Neural Network: Neural Network based segmentation is totally different from conventional segmentation algorithms. In this, an image is firstly mapped into a Neural Network. Where every Neuron stands for a pixel [24] , thus image segmentation problem is converted into energy minimization problem. The neural network was trained with training sample set in order to determine the connection and weights between nodes. Neural network segmentation includes two important steps feature extraction and image segmentation based on neural network. Feature extraction is very crucial as it determines input data of neural network [25] , firstly some features are extracted from the images, such that they become suitable for segmentation and then they were the input of the neural network. All of the selected features compose of highly non-linear feature space of cluster boundary. Neural network based segmentation have three basic characteristics:
+ (i). High parallel ability and fast computing [24]. 
+(ii). Improve the segmentation results when the data deviates from the normal situation [24]
+(iii).Reduced requirement of expert intervention during the image segmentation process. However there are some drawbacks of neural networks based segmentation either, such as:
+ (a). Some kind of segmentation information should be known beforehand. 
+(b). Neural network should be trained using learning process beforehand [24] 
+(d). Period of training may be very long, and overtraining should be avoided at the same time.
+ Based on the architecture, Artificial Neural Network can be grouped into 2 categories: 
+1. Feed-Forward Network
+ 2. Feed-Backward Network or Recurrent Network 
+[11]
+In feed-forward network, the neurons are arranged in layers that have unidirectional connections between them. Feed forward networks produce only one set of output values. It is called as static network because, the output values does not depend on previous output values. The output values are produced only based on current input. Feed forward network is also called as memoryless network.  In feedback network, the neurons are arranged in layers that have bidirectional connections between them .Feedback networks produce a set of values which is updated based on the output values fed. Feedback network is also known as dynamic network because the output values depend up on the previous state values.[11]
+-> Back Propagation Algorithm: 
+Back Propagation algorithm [26] is used in layered feedforward ANN. This algorithm works for feed-forward networks with continuous output. In this network, the neurons are organized in layers and send their signals in the forward direction. The errors generated are propagated in the backward direction. The network receives the input by neurons in the input layer and the output of the network is given by the neurons on an output layer. The network consists of one or more intermediate hidden layers. Supervised learning is used in Back Propagation algorithm i.e., Examples of both the input and the output to be computed is given to the algorithm. The error between the input and the computed output is calculated.  The network is trained with random weights and later the weights are adjusted to get the minimal error. The network will be perfect if the error is minimal. In back propagation, the weights and thresholds are changed each time an example is presented, such that the error gradually reduces. This is repeated until there is no change in the error.[11]
+MR image segmentation based on feed forward neural networks relies heavily on the training set used for their supervised training. The training set is constructed by selecting feature vectors from a single MR image or an ensemble of MR images and reflects the judgment of the human experts who assign labels to the feature vectors according to the tissues they represent. [11][27]
+Hybrid Techniques: Methods for performing segmentations vary widely depending on the specific application, imaging modality, body region and other factors. There is currently no single segmentation method that can yield acceptable results for every medical image. Combining several segmentation techniques together to form a hybrid framework can sometimes significantly improve the segmentation performance and robustness comparing to each individual component. The hybrid segmentation approach integrates boundary-based and region-based segmentation methods that amplify the strength but reduce the weakness of both approaches. [28]
+![rs7](https://user-images.githubusercontent.com/40786928/68040692-e1efb380-fcdf-11e9-86e4-87807d597c27.png)
+
+
+[11]
+
+
+
 
 ### Related Literature
 S. R. Telrandhe et al. [1] proposed brain tumor detection based on K-Means clustering algorithm that is unsupervised method based on neural network classifier. They used median filtering and morphological operation as preprocessing and it includes image filtering and skull masking. Preprocessed data was segmented with K-Means clustering and Object Labeling with Histogram of Oriented Gradients. In order to detect and classify brain tumor, Support Vector Machine (SVM) was used. Although K-Means clustering algorithm is easy to implement, accuracy is lower than expected. However, with the help of Object Labeling and SVM, detection of tumor can be easier and accuracy of classification can be raised.   
 L. Zhao & K. Jia [2] achieved considerable brain tumor segmentation accuracy by designing a three-stream framework named as multiscale CNNs that combines multimodal features from T1, T1-enhanced, T2, and FLAIR MRI images. Their proposed CNNs architecture was built with three-pathway streams: one way with small input image size 12 * 12, one with middle input image size 28 * 28, and last one with large size 48 *48. They used 2D CNNs to reduce computation time. Their model took the class of the central input patch as prediction result and input patch of the network is 2D patches from four modalities that are T1, T1c, T2 and FLAIR. They obtained output accuracy of about 90% for some dataset. CNN gives better results compare to K-Means, but its computation time and complexity may occur some problems. In order to achieve high accuracy results with CNN, our dataset should be as large and homogeneous as possible.  
 Random Forest approach, a solution for brain tumor detection, was discussed in [3]. These authors built forests of binary decision trees to avoid overfitting, using randomly chosen subsets of the training data, and randomly chosen subset of features for each tree. Histogram normalization, computed features and discarding missing data were used for preprocessing. They considered Dice score to compute accuracy. Initially the Dice score was 0.5339, however, they performed post-processing and it rose the Dice score to 0.8036. Their proposed methodology detects tumors of 2cm diameter. Creating binary decision trees and random forest is easy from the point of complexity. But, in order to reduce overfitting problem and increase accuracy, there should be lots of binary trees. In addition to that, with post-processing operation, computational time may be a problem.  
 S. Huda et al. [4] proposed a globally optimized hybrid significant tumor feature selection algorithm that is combined with bagging and decision tree to identify oligodendrogliomas with the chemosensitive attribute and to minimize the effect of non-homogeneous or imbalanced data set. Their algorithm as called GANNIGMA (Globally Optimized Artificial Neural Network Input Gain Measurement Approximation) hybrid feature selection designed to find out significant features that help to create a simplified rule. Proposed hybrid approach integrated the knowledge about relationship between filter and wrapper approaches. This approach helped to provide a simplified decision rule and to obtain higher accuracy. Hybrid feature selection gives the highest accuracy results. However, it has the disadvantage of complexity, thus this may lead to difficulties at implementation steps. If there may occur a problem at some step of processing, stepping backward also causes wasting of time.  
+
+•	Brain Tumor Segmentation from MRI Head Scans through GSO based FCM Clustering and Region Growing Technique: This proposed work is aimed to develop an automatic method for brain tumor segmentation based on glowworm swarm optimization based fuzzy c-means clustering (GSOFCM) and region growing technique. The proposed method consists of three stages: Stage-1 is accelerating the FCM clustering for tissue segmentation process based on GSO. In Stage-2, is an abnormal detection process that helps to check the results of GSOFCM method by fuzzy symmetric measure (FSM). In Stage3 is segment the tumor region from abnormal slices by region growing technique. GSO for selecting the initial centroids for the FCM method and segments the brain tissues such as background, gray matter (GM), white matter (WM), cerebrospinal fluid (CSF). Then abnormal detection process is done by FSM. Finally, the region growing method is applied in abnormal slices to segment the tumor region. The experimental results show that the proposed method gives satisfied results for brain tumor segmentation. The computation time for tumor segmentation ranged from 1 to 2 minutes depending on the size of the dataset. The study results compared to other methods is in the table below:[33]
+
+
+![rs8](https://user-images.githubusercontent.com/40786928/68040837-3135e400-fce0-11e9-8798-a224b1410adb.png)
+The proposed method resulted better at accuracy compared to other methods except [34]
+method and has faster computation time.
+•	Automatic Semantic Segmentation of Brain Gliomas from MRI Images Using a Deep Cascaded Neural Network: Proposed method can not only localize the entire tumor region but can also accurately segment the intratumor structure. The proposed work was based on a cascaded deep learning convolutional neural network consisting of two subnetworks: (1) a tumor localization network (TLN) and (2) an intratumor classification network ITCN(IntraTumor Convolutional Network).The goal of the first subnetwork was to define the tumor region from an MRI slice. FCN-8s(Fully-Convolutional Network) is used for TLN.Then, the ITCN was used to label the defined tumor region into multiple subregions. Particularly, ITCN exploited a convolutional neural network (CNN) with deeper architecture and smaller kernel. The proposed approach was validated on multimodal brain tumor segmentation (BRATS 2015) datasets, which contain 220 high-grade glioma (HGG) and 54 low-grade glioma (LGG) cases. Dice similarity coefficient (DSC), positive predictive value (PPV), and sensitivity were used as evaluation metrics. Our experimental results indicated that our method could obtain the promising segmentation results and had a faster segmentation speed. More specifically, the proposed method obtained comparable and overall better DSC values (0.89, 0.77, and 0.80) on the combined (HGG + LGG) testing set, as compared to other methods. [35]
+### Comparisons and Conlusions:
+•	Edge detection methods require a balance between detecting accuracy and noise immunity. If the level of detecting accuracy is too high, noise may bring in fake edges making the outline of images unreasonable and if the degree of noise immunity is too excessive [24] , some parts of the image outline may get undetected and the position of objects may be mistaken. Thus, edge detection algorithms are suitable for images that are simple and noise-free as well often produce missing edges or extra edges on complex and noisy images [30][11] .
+•	Compared to edge detection method, segmentation algorithms based on region are relatively simple and more immune to noise [24] . Edge based methods partition an image based on rapid changes in intensity near edges whereas region based methods such as region growing,watershed and snakes, partition an image into regions that are similar according to a set of predefined criteria.[11]
+•	In region growing methodologies are not standard methods for validate segmentation; the main problem is quality of segmentation in the border of tumor. This methods are good for homogeneous tumor but not for heterogeneous tumor. [31]
+•	Classification based segmentation algorithms(K-NN,SVM,Bayers) segments tumor accurately and produce good results for large data set but undesirable behaviours can occur in case of where a class is under represented in training data. [31]
+•	Clustering algorithms(K-means,Fuzzy,Hierarchical clustering) performs very simple, fast and produce good results for non-noise image but for noise images it leads to serious inaccuracy in the segmentation. [31]  .This could be solved by using accurate pre-processing algorithms (filtering,skull masking) before segmentation.
+
+•	Neural networks  performs little better on noise field and no need of assumption of any fundamental data allocation but learning process is the biggest disadvantage of it. [31]
+
+•	BPN(Back Propogation Neural Network) classifier with increase in nodes gives fast and accurate classification that can be effectively used for segmenting MRI brain images with high level of accuracy and the log sigmoid function is the best activation function for the medical image recognition application.[32]
+
+•	SVM can classify the brain image as normal or abnormal more accurately than SOM(Self-organizing maps) neural network. [32]
+
+•	It is concluded that Hybrid methods are better than using just one method.BPN Neural network,SVM,Fuzzy,K-means can be used for Hybrid Segmentation.
 
 ### References  
 [1] S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.  
