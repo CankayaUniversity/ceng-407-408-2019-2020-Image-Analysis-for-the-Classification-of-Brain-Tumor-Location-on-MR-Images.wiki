@@ -6,69 +6,63 @@ In today’s world, after heart and lung diseases, cancer is the second biggest 
 MRI is an advanced medical imaging technique providing rich information about the human soft-tissue anatomy. It is mostly used in radiology in order to visualize the structure and function of the human body. It produces the very detailed images of the body in any direction. Particularly, MRI is useful in neurological (brain), musculoskeletal, and oncological (cancer) imaging because it offers much greater contrast between the diverse soft tissues of the body than the computer tomography (CT). MRI is different from CT, it does not use ionizing radiation, but uses an effective magnetic field to line up the nuclear magnetization of hydrogen atoms in water in the body [1].    
 On a T1-weighted scans show tissues with high fat content (such as white matter) appear bright and compartments filled with water (CSF) appears dark. This is good for demonstrating anatomy. On a T2-weighted scan compartments filled with water (such as CSF compartments) appear bright and tissues with high fat content (such as white matter) appear dark. This is good for demonstrating pathology since most, but not all, lesions (damaged tissue) tend to develop edema and are associated with an increase in water content.With the addition of an additional RF pulse and additional manipulation of the magnetic gradients, a T2-weighted sequence can be converted to a FLAIR sequence, in which free water is now dark, but edematous tissues remain bright. This sequence in particular is currently the most sensitive way to evaluate the brain for demyelinating diseases, such as MS [2].  
 Brain tumor is any mass that results from an abnormal and an uncontrolled growth of cells in the brain. Brain tumors are generally classified into three common types: benign (noncancer), pre-malignant (pre-cancerous stage), malignant tumor (cancer). Benign brain tumors are low grade, non cancerous brain tumors, which, grow slowly and push aside normal tissue but do not invade the surrounding normal tissue. Malignant brain tumor is cancerous brain tumor, which grow rapidly and invade the surrounding normal tissue [3]. Tumors are classified based on the four properties for intratumoral regions, namely “edema”, “non enhancing (solid) core”, “necrotic (or fluid-filled) core,” and “active core”. The annotating of both high and low grade cases are separated from different structures. Human experts indicate each segmentation map into three classes, namely the “whole” tumor (including all four tumor classes), the tumor “core” (including all tumor classes except “edema”), and the “active” tumor (containing the “active core” only). The perifocal edema and core regions also appear in FLAIR, T2- weighted images and more sensitive to suspect brain pathology [4].  
-The main challenges of brain tumor segmentation are its various sizes, shapes, and appearance at different locations. The deformation of surrounding structures in the brain due to mass effect or edema also complicates the brain tumor segmentation [5] . The artifacts and noise are other obstacles in brain tumor segmentation [6][7]. For the segmentation pattern recognition technique is widely used [8]. The tumor can be segmented as the outlined of the tissues. The tumor mass effect can change the normal tissues. The segment of gliomas is important for treatment. Images can be tested by using magnetic resonance imaging (MRI) or Computed Tomography (CT) scan. Accurate classification of medical imaging is needed for clinical diagnosis [9][10]. Many papers are explored on this topic with solutions and many of the researchers do not know about which is the best paper to continue their new research [11]. 
+The main challenges of brain tumor segmentation are its various sizes, shapes, and appearance at different locations. The deformation of surrounding structures in the brain due to mass effect or edema also complicates the brain tumor segmentation [5]. The artifacts and noise are other obstacles in brain tumor segmentation [6][7]. For the segmentation pattern recognition technique is widely used [8]. The tumor can be segmented as the outlined of the tissues. The tumor mass effect can change the normal tissues. The segment of gliomas is important for treatment. Images can be tested by using magnetic resonance imaging (MRI) or Computed Tomography (CT) scan. Accurate classification of medical imaging is needed for clinical diagnosis [9][10]. Many papers are explored on this topic with solutions and many of the researchers do not know about which is the best paper to continue their new research [11]. 
 In this study we aim to improve some of the algorithms developed for brain tumor and image processing segmentation. Establishing methods that can classify the presence and location of tumor in its early stage is a current challenge in medical imaging. The reason behind is that there are types of tumors and types of MRI images, thus if the dataset will not homogeneous, that means, if similar models will be trained, accuracy will only high for same type of tumor MRI images. That leads to biased results. Our main goal for this project is to detect tumor location in brain MRI images and we are going to achieve this goal by using image processing and machine learning algorithms such as K-Means, Decision Tree, and Support Vector Machine. We firstly input MRI data sets we get from TCIA’s official website. Than we will implement preprocessing methods to images to reduce noise and to increase accuracy of segmentation methods. After preprocessing we will implement segmentation methods, preferably Hybrid Techniques or Neural Network Techniques. We aim to increase accuracy and computation of the algorithms so that brain tumors can be detected correctly on early stages to help doctors.In the rest of the paper we will explain some of the most used and successful algorithms used for tumor segmentation,we will explain some of the other studies done in this area and in the last chapter will give our comparison about algorithms and studies done so far.  
-The purpose of this paper is to review the studies that are related to brain tumor detection and diagnosis using image processing and machine learning algorithms and to decide the most practicable algorithms for the project.  
+The purpose of this paper is to review the studies that are related to brain tumor detection and diagnosis using image processing and machine learning algorithms and to decide the most practicable algorithms for the project.
+  
 ### Examples of Segmentation Algorithms:
-Thresholding: Tresholding is one of the frequently used method for image segmentation. This method is effective for images with different intensities. Using this method, the image is partitioned directly into different regions  based on the intensity values. [11]
-Edge based segmentation: Edge based segmentation methods partition an image based on rapid changes in intensity near edges [29] .  The result is a binary image. [11]
-Region Growing Technique: Region growing method is one of the popular segmentation methods. This method starts with a seed pixel and grows the region by adding the neighbouring pixels based on threshold value. When the growth of a region stops, another seed pixel which does not belong to any other region is chosen and the process is repeated [14] . The region growing is stopped when all pixels belongs to some region. Region growing segmentation is particularly used for delineation of small, simple structures such as tumours and lesions [15][11] . Region-growing approaches exploit the important fact that pixels which are close together have similar gray values. 
-Start with a single pixel (seed) and add new pixels slowly 
-(1) Choose the seed pixel 
-(2) Check the neighboring pixels and add them to the region if they are similar to the seed 
-(3) Repeat step 2 for each of the newly added pixels; stop if no more pixels can be added.
-[13]
+**Thresholding:** Tresholding is one of the frequently used method for image segmentation. This method is effective for images with different intensities. Using this method, the image is partitioned directly into different regions  based on the intensity values [11]. 
+Edge based segmentation: Edge based segmentation methods partition an image based on rapid changes in intensity near edges [29]. The result is a binary image [11].  
+**Region Growing Technique:** Region growing method is one of the popular segmentation methods. This method starts with a seed pixel and grows the region by adding the neighbouring pixels based on threshold value. When the growth of a region stops, another seed pixel which does not belong to any other region is chosen and the process is repeated [14]. The region growing is stopped when all pixels belongs to some region. Region growing segmentation is particularly used for delineation of small, simple structures such as tumours and lesions [15][11]. Region-growing approaches exploit the important fact that pixels which are close together have similar gray values.   
+Start with a single pixel (seed) and add new pixels slowly   
+**(1)** Choose the seed pixel   
+**(2)** Check the neighboring pixels and add them to the region if they are similar to the seed   
+**(3)** Repeat step 2 for each of the newly added pixels; stop if no more pixels can be added [13].  
 The various limitations in using this method are
  - Sometimes, manual interaction is required to select the seed point. 
-- Sensitive to noise so it produces holes or over segmentation in the extracted regions. [16] [11]
+ - Sensitive to noise so it produces holes or over segmentation in the extracted regions [16][11]. 
 The main assumption of this approach is that regions are nearly constant in image intensity. - This approach will not work for non-smoothly varying regions (e.g., textured regions).
- - More sophisticated approaches are required to allow for more realistic intensity variations due to shading.[13]
-Genetic algorithm
-(GA) is a meta-heuristic algorithm which is inspired by natural selection. Genetic algorithms provide solutions to search and optimization and problems. These algorithms depend upon bio-inspired operators. These operators are crossover, mutation, and selection etc apart from defining the optimization function. [36]
-
-
-
-Classifiers:
-- KNN K-Nearest Neighbour (k-NN):
-K-NN classification technique is the simplest technique that provides good classification accuracy [17] The k-NN algorithm is based on a distance function and a voting function in k-Nearest Neighbours, the metric employed is the Euclidean distance [18] . The k-NN has higher accuracy and stability for MRI data than other common statistical classifiers, but has a slow running time [19] . The segmentation steps of k-NN are,
-  Step1: Determine k value 
-Step2: Calculate distance between the query instance and the training samples
- Step3: Sort the distance based on the kth minimum distance
- Step4: Assign the majority class
- Step5: Determine the class
- Step6: Segment the brain abnormalities [11]
-  -- SVM(Support Vector Machine):
-Instead of minimizing an objective function based on the training samples (such as mean square error), the SVM attempts to minimize the bound on the generalization error (i.e., the error made by the learning machine on the test data not used during training). As a result, an SVM tends to perform well when applied to data outside the training set. SVM achieves this advantage by focusing on the training examples that are most difficult to classify. These “borderline” training examples are called support vectors. The SVM classifier is based on the hyperplane that maximizes the separating margin between the two classes.  The basic SVM takes a set of input data and predicts, for each given input, which of two possible classes forms the output, making it a non-probabilistic binary linear classifier. In addition to performing linear classification, SVMs can efficiently perform a non-linear classification using kernel trick, implicitly mapping their inputs into high-dimensional feature spaces. To maximize the margin between the classes its kernel is used to control the empirical risk and classification. There are many kernel functions such as linear, polynomial of degree and Radial basis function (RBF). Among these kernel functions, a radial basis function proves to be better for MRI brain images [20] . 
-SVM has two stages; training and testing stage. SVM trains itself by features given as an input to its learning algorithm. During training SVM selects the suitable margins between two classes. Features are labeled according to class associative with particular class. Artificial neural network has a few issues having local minima and number of neurons selection for each problem. In order to resolve this problem SVM occupies no local minima and overhead to neurons selection by initiating the idea of hyper planes. [11]
-Clustering:  A Clustering is one of the most useful techniques in MRI Segmentation, where it classifies pixels into classes, without knowing previous information or training. It classifies pixels with highest probability into the same class. Clustering technique training is done by using pixel features with properties of each class [21][11] .  
-K-Means: K-means clustering algorithm is the simplest unsupervised learning algorithm that can solve clustering problem. The procedure followed to classify a given set of data through a certain number of clusters is very simple. In K-means ‘K’ centres are defined, one for each cluster. These clusters must be placed far away from each other. The next step is to take a point belonging to a given data set and associate it to the nearest centre. When no point is pending, the first step is completed and early grouping is done. The second step is to recalculate ‘k’ new centroids as barycentre of the clusters resulting from the previous step. After having ‘K’ new centroids a new binding has to be done between the same data set points and the nearest new centre. A loop has been generated. As a result of this loop, the k centres change their location step by step until centres do not move any more. 
-Algorithmic steps for K-means clustering:
- Let X = {x1, x2, x3, ....xn}be the set of data points and V = { v1, v2, v3, ....vc }be the set of centres. 
-Step1: Randomly select ‘c’ cluster centres 
-Step2: Calculate the distance between each data point and cluster centres. Step3: Assign the data point to the cluster centre whose distance from the cluster centre is minimum of all the    cluster centres.
-Step4: Recalculate the new cluster centre using 
-
-![rs1](https://user-images.githubusercontent.com/40786928/68040277-144ce100-fcdf-11e9-890c-f4816ab53418.png)
-Where ‘Ci’ represents the number of data points in ith cluster.
- Step5: Recalculate the distance between each data point and newly obtained cluster centres.
- Step6: If no data point was reassigned then stop, otherwise repeat from step 3. K-means algorithm is fast, robust and easier to understand. It also gives better result when data set are well separated from each other. But, if there are 2 highly overlapping data then k-means will not be able to resolve that there are 2 clusters. [11]
--Fuzzy C-Means: FCM clustering is an unsupervised method for the data analysis. This algorithm assigns membership to each data point corresponding to each cluster centre on the basis of distance between the cluster centre and the data point. The data point near to the cluster centre has more membership towards the particular centre. Generally, the summation of membership of each data point should be equal to one. [11]
-Algorithmic steps for fuzzy C-means clustering:    
- Let X = {x1, x2, x3, ....xn}be the set of data points and
- V = { v1, v2, v3, ....vc}be the set of cluster centres. 
-Step1: Randomly select ‘c’ cluster centres 
-Step2: Calculate the fuzzy membership ‘µij’ using the equation
-![rs2](https://user-images.githubusercontent.com/40786928/68040287-1878fe80-fcdf-11e9-89f3-cfff8054b4d6.png)
-
-Step3: Compute the fuzzy centres ‘vj’ using
-![rs3](https://user-images.githubusercontent.com/40786928/68040294-1ca51c00-fcdf-11e9-890d-8618aeb68f97.png)
-Step4: Repeat step2 and step3 until the minimum ‘J’ value is achieved or
-![rs4](https://user-images.githubusercontent.com/40786928/68040303-2038a300-fcdf-11e9-81f0-8bfdb163b519.png)
-where;
-![rs5](https://user-images.githubusercontent.com/40786928/68040309-23cc2a00-fcdf-11e9-8bed-3eaa19132548.png)
-![rs5 2](https://user-images.githubusercontent.com/40786928/68040312-275fb100-fcdf-11e9-8b13-34f818c34ea8.png)
-
+ - More sophisticated approaches are required to allow for more realistic intensity variations due to shading [13].    
  
+**Genetic Algorithm:** (GA) is a meta-heuristic algorithm which is inspired by natural selection. Genetic algorithms provide solutions to search and optimization and problems. These algorithms depend upon bio-inspired operators. These operators are crossover, mutation, and selection etc apart from defining the optimization function [36]. 
+ 
+**Classifiers:**
+- **KNN K-Nearest Neighbour (k-NN):**
+K-NN classification technique is the simplest technique that provides good classification accuracy [17]. The k-NN algorithm is based on a distance function and a voting function in k-Nearest Neighbours, the metric employed is the Euclidean distance [18]. The k-NN has higher accuracy and stability for MRI data than other common statistical classifiers, but has a slow running time [19]. The segmentation steps of k-NN are:  
+ **Step1:** Determine k value   
+ **Step2:** Calculate distance between the query instance and the training samples  
+ **Step3:** Sort the distance based on the kth minimum distance  
+ **Step4:** Assign the majority class  
+ **Step5:** Determine the class  
+ **Step6:** Segment the brain abnormalities [11]  
+
+- **SVM (Support Vector Machine):**
+Instead of minimizing an objective function based on the training samples (such as mean square error), the SVM attempts to minimize the bound on the generalization error (i.e., the error made by the learning machine on the test data not used during training). As a result, an SVM tends to perform well when applied to data outside the training set. SVM achieves this advantage by focusing on the training examples that are most difficult to classify. These “borderline” training examples are called support vectors. The SVM classifier is based on the hyperplane that maximizes the separating margin between the two classes. The basic SVM takes a set of input data and predicts, for each given input, which of two possible classes forms the output, making it a non-probabilistic binary linear classifier. In addition to performing linear classification, SVMs can efficiently perform a non-linear classification using kernel trick, implicitly mapping their inputs into high-dimensional feature spaces. To maximize the margin between the classes its kernel is used to control the empirical risk and classification. There are many kernel functions such as linear, polynomial of degree and Radial basis function (RBF). Among these kernel functions, a radial basis function proves to be better for MRI brain images [20].   
+SVM has two stages; training and testing stage. SVM trains itself by features given as an input to its learning algorithm. During training SVM selects the suitable margins between two classes. Features are labeled according to class associative with particular class. Artificial neural network has a few issues having local minima and number of neurons selection for each problem. In order to resolve this problem SVM occupies no local minima and overhead to neurons selection by initiating the idea of hyper planes [11].
+   
+**Clustering:**
+A Clustering is one of the most useful techniques in MRI Segmentation, where it classifies pixels into classes, without knowing previous information or training. It classifies pixels with highest probability into the same class. Clustering technique training is done by using pixel features with properties of each class [21][11].  
+  
+- **K-Means:** K-means clustering algorithm is the simplest unsupervised learning algorithm that can solve clustering problem. The procedure followed to classify a given set of data through a certain number of clusters is very simple. In K-means ‘K’ centres are defined, one for each cluster. These clusters must be placed far away from each other. The next step is to take a point belonging to a given data set and associate it to the nearest centre. When no point is pending, the first step is completed and early grouping is done. The second step is to recalculate ‘k’ new centroids as barycentre of the clusters resulting from the previous step. After having ‘K’ new centroids a new binding has to be done between the same data set points and the nearest new centre. A loop has been generated. As a result of this loop, the k centres change their location step by step until centres do not move any more.   
+Algorithmic steps for K-means clustering:  
+Let X = {x1, x2, x3, ....xn} be the set of data points and V = { v1, v2, v3, ....vc }be the set of centres. 
+  - **Step1:** Randomly select ‘c’ cluster centres 
+  - **Step2:** Calculate the distance between each data point and cluster centres.  
+  - **Step3:** Assign the data point to the cluster centre whose distance from the cluster centre is minimum of all the cluster centres.  
+  - **Step4:** Recalculate the new cluster centre using ![rs1](https://user-images.githubusercontent.com/40786928/68040277-144ce100-fcdf-11e9-890c-f4816ab53418.png) where ‘Ci’ represents the number of data points in ith cluster.  
+  - **Step5:** Recalculate the distance between each data point and newly obtained cluster centres.  
+  - **Step6:** If no data point was reassigned then stop, otherwise repeat from step 3. K-means algorithm is fast, robust and easier to understand. It also gives better result when data set are well separated from each other. But, if there are 2 highly overlapping data then k-means will not be able to resolve that there are 2 clusters [11].  
+
+- **Fuzzy C-Means:** FCM clustering is an unsupervised method for the data analysis. This algorithm assigns membership to each data point corresponding to each cluster centre on the basis of distance between the cluster centre and the data point. The data point near to the cluster centre has more membership towards the particular centre. Generally, the summation of membership of each data point should be equal to one [11].   
+Algorithmic steps for fuzzy C-means clustering:    
+ Let X = {x1, x2, x3, ....xn}be the set of data points and  
+ V = { v1, v2, v3, ....vc}be the set of cluster centres. 
+  - **Step1:** Randomly select ‘c’ cluster centres   
+  - **Step2:** Calculate the fuzzy membership ‘µij’ using the equation ![rs2](https://user-images.githubusercontent.com/40786928/68040287-1878fe80-fcdf-11e9-89f3-cfff8054b4d6.png)  
+  - **Step3:** Compute the fuzzy centres ‘vj’ using ![rs3](https://user-images.githubusercontent.com/40786928/68040294-1ca51c00-fcdf-11e9-890d-8618aeb68f97.png)  
+  - **Step4:** Repeat Step2 and Step3 until the minimum ‘J’ value is achieved or ![rs4](https://user-images.githubusercontent.com/40786928/68040303-2038a300-fcdf-11e9-81f0-8bfdb163b519.png) where;  
+![rs5](https://user-images.githubusercontent.com/40786928/68040309-23cc2a00-fcdf-11e9-8bed-3eaa19132548.png)  
+![rs5 2](https://user-images.githubusercontent.com/40786928/68040312-275fb100-fcdf-11e9-8b13-34f818c34ea8.png)  
 The first loop of the algorithm calculates membership values for the data points in clusters and the second loop recalculates the cluster centres using these membership values. When the cluster centre stabilizes the algorithm ends. The FCM algorithm gives best result for overlapped data set and also gives better result than k-means algorithm. Here, the data point can belong to more than one cluster centre.
 The main drawback of FCM is
  1) the sum of membership value of a data point xi in all the clusters must be one but the outlier points has more membership value. So, the algorithm has difficulty in handling outlier points.
@@ -131,41 +125,41 @@ method and has faster computation time.
 •	It is concluded that Hybrid methods are better than using just one method.BPN Neural network,SVM,Fuzzy,K-means can be used for Hybrid Segmentation.
 
 ### References  
-[1] Kekre, H. B., Tanuja K. Sarode., Saylee M. Gharge (2009):"Detection and Demarcation of Tumor using Vector Quantization in MRI images", IJEST, Vol: 1, No: 2, pp: 59-66.
-[2] MRI Basics- https://my-ms.org/mri_basics.htm
-[3] T. Kalaiselvi, P. Nagaraja, “Brain Tumor Segmentation from MRI scans through Bit-plane Slicing and Clustering Techniques”, In the Proceedings of the 2015 National Conference on Recent Advances in Computer Science and Applications (NCRACSA2015), Gandhigram, India, pp.89-94, 2015.
-[4] B. Menze, A. Jakab , S. Bauer, J.K. Cramer, K. Farahani K, “The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS)”. IEEE Transactions on Medidal Imaging, Vol. 34, pp.1993-2024, 2015
-[5] S.V. Aswathy, G. Glan Deva Dhas and S.S. Kumar, “A Survey on Detection of brain tumor from MRI brain images”, IEEE International Conference on control, Instrumentation, Communication and computational technologies (ICCICCT), 2014.
-[6] Luxit Kapoor and Sanjeev Thakur, “A survey on brain tumor detection using image processing techniques”, IEEE international conference on cloud computing, data science, and engineering confluence, pp. 582-585, 2017.
-[7] Rajesh C.Patel and A. S. Bhalchandra, “Brain tumor extraction from MR Images using Matlab”, International Journal of electronic communication and soft computing science and engineering, vol. 2 no. 1, 2012.
-[8] J. Sleva Kumar, A. Lekshmi and T. Arivoli, ”Brain tumor segmentation and its area calculation in brain MR Images using K means clustering and fuzzy C means algorithm”, IEEE international conference on advances in engineering science and management (ICAESM), 2012.
-[9] M. N. Wu, C.C Lin and C.C. Chang, “Brain tumor detection using color-based K means clustering segmentation”, Third International conference on intelligent information hiding and multimedia signal processing (IIH-MSP), 2007.
-[10]N.N Gopal and M. Karnal, Diagnose brain tumor through MRI using image processing clustering algorithms such as fussy C means along with intelligent optimization techniques”, IEEE International conference on computational intelligence and computing research, 2010
-[11]MRI BRAIN IMAGES SEGMENTATION TECHNIQUES – A REVİEW, D.SELVARAJ Department of ECE, Sathyabama University, Chennai, Tamilnadu, India R.DHANASEKARAN, Syed Ammal Engineering College, Ramanathapuram, Tamilnadu, India, D.Selvaraj et.al / Indian Journal of Computer Science and Engineering (IJCSE), Vol. 4 No.5 Oct-Nov 2013
-[12]TCIA(The Cancer Imaging Archieve) website - https://www.cancerimagingarchive.net/
-[13]  https://www.cse.unr.edu/~bebis/CS791E/Notes/RegionGrowing.pdf
-[14] Mancas, M., Gosselin, B., Macq, B(2005): “Segmentation using a Region Growing Thresholding,” Proceedings of the Electronic imaging Conference of the International society for optical imaging (SPIE/EI 2005), San Jose.
-[15] Dzung L.Pharm, Chenyang Xu, Jerry L.Prince (1998): “A Survey of Current Methods in Medical Image Segmentation,” Technical Report JHU / ECE 99-01, Department of Electrical and Computer Engineering.
-[16]Brinkmann, B.H., Manduca, A., Robb, R.A(1998): “Optimized homomorphic unsharp masking for MR grayscale inhomogeneity correction,” IEEE T. Med. Imag., 17:161–171.
-[17]Warfield, S.,  Duda, (2001): “K-Nearest Neighbour Classification”.
-[18]El-Sayed, A.,  El-Dahshan, Abdel-Badeeh, M. S.  Tamer, H. Y (2010): “A Hybrid Technique for Automatic MRI Brain Images Classification”, digital Signal Processing, Vol. 20, Issue 2, March 2010, pp. 433-441.
-[19] Clarke, L. P., Velthuizen, R. P., Phuphanich, S., Schellenberg, J. D., Arrington, J. A. Silbiger, M (1993): “MRI: Stability of Three Supervised Segmentation Techniques”, Magnetic Resonance Imaging, 11: pp. 95-106, 1993.
-[20] Zhang, K., CAO, H.X., Yan, H (2006): “Application of support vector machines on network abnormal intrusion detection”, Application Research of Computers, Vol.5, pp.98-100.
-[21]Pham, D., Xu, C. Prince, L. (2000):“Current methods in medical image segmentation”, Annual review of Biomedical Engineering, PP. 315-337.
-[22]Cox, E.,(2005): “ Fuzzy Modeling and Genetic Algorithms for Data mining and Exploration,” Elsevier, 2005
-[23]Hall, L.O., Bensaid, A.M., Clarke, L.P., Velthuizen, R.P., Silbiger, M.S., Bezdek. J (1992): “A comparison of neural network and fuzzy clustering techniques in segmenting magnetic resonance images of the brain,” IEEE Trans Neural Network, Vol.3, pp.672–682  
-[24]Kang, W.X., Yang, Q.Q., Liang, R.R (2009): “The Comparative Research on Image Segmentation Algorithms”, IEEE Conference on ETCS, pp. 703-707.
-[25]Zhu, C., Ni, C., Li, Y., Gu, G (2009): “General Tendencies in Segmentation of Medical Ultrasound Images”, International Conference on ICICSE, pp. 113-117.
-[26]Rumelhard, D., Mcclelland, J,(1986): “Parallel Distributed Processing”, MIT Press, Cambridge, Mass.
-[27]Jabbar, N., Mehrotra, M (2008): “Application of fuzzy neural network for image tumor description,” Proc. of World Academy of Science, Engineering and Technology; 34:575-77.
-[28] Chapter 1 Hybrid Segmentation Methods -https://academiccommons.columbia.edu/doi/10.7916/D8D226WB/download
-[29]Gonzalez, Rafael C., Richard E.Woods (2007): “Digital Image Processing”, Pearson Education., 3rd Edition.
-[30]Varshney, S. S., Rajpal, N., Purwar, R (2009): “Comparative Study of Image Segmentation Techniques and Object Matching using Segmentation”, Proceeding of International Conference on Methods and Models in Computer Science, pp. 1-6.
-[31] A Review on Automated Brain Tumor Detection and Segmentation from MRI of Brain, Sudipta Roy, Sanjay Nag, Indra Kanta Maitra, Samir Kumar Bandyopadhyay,2013
-[32]A REVIEW ON CURRENT MRI BRAIN TISSUE SEGMENTATION, FEATURE EXTRACTION AND CLASSIFICATION TECHNIQUES, D. SELVARAJ, R. DHANASEKARAN,2013
-[36] S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.  
-[37] L. Zhao, K. Jia (2016). Multiscale CNNs for Brain Tumor Segmentation and Diagnosis.  
-[38] Z. Kap´as,  L. Lefkovits, L. Szil´agyi (2016). Automatic Detection and Segmentation of Brain Tumor Using Random Forest Approach.  
-[39] S. Huda, J. Yearwood, H. F. Jelinek, M. M. Hassan, G. Fortino (2016). A Hybrid Feature Selection With Ensemble Classification for Imbalanced Healthcare Data: A Case Study for Brain Tumor Diagnosis.  
+[1] Kekre, H. B., Tanuja K. Sarode., Saylee M. Gharge (2009):"Detection and Demarcation of Tumor using Vector Quantization in MRI images", IJEST, Vol: 1, No: 2, pp: 59-66.  
+[2] MRI Basics- https://my-ms.org/mri_basics.htm  
+[3] T. Kalaiselvi, P. Nagaraja, “Brain Tumor Segmentation from MRI scans through Bit-plane Slicing and Clustering Techniques”, In the Proceedings of the 2015 National Conference on Recent Advances in Computer Science and Applications (NCRACSA2015), Gandhigram, India, pp.89-94, 2015.  
+[4] B. Menze, A. Jakab , S. Bauer, J.K. Cramer, K. Farahani K, “The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS)”. IEEE Transactions on Medidal Imaging, Vol. 34, pp.1993-2024, 2015  
+[5] S.V. Aswathy, G. Glan Deva Dhas and S.S. Kumar, “A Survey on Detection of brain tumor from MRI brain images”, IEEE International Conference on control, Instrumentation, Communication and computational technologies (ICCICCT), 2014.  
+[6] Luxit Kapoor and Sanjeev Thakur, “A survey on brain tumor detection using image processing techniques”, IEEE international conference on cloud computing, data science, and engineering confluence, pp. 582-585, 2017.  
+[7] Rajesh C.Patel and A. S. Bhalchandra, “Brain tumor extraction from MR Images using Matlab”, International Journal of electronic communication and soft computing science and engineering, vol. 2 no. 1, 2012.  
+[8] J. Sleva Kumar, A. Lekshmi and T. Arivoli, ”Brain tumor segmentation and its area calculation in brain MR Images using K means clustering and fuzzy C means algorithm”, IEEE international conference on advances in engineering science and management (ICAESM), 2012.  
+[9] M. N. Wu, C.C Lin and C.C. Chang, “Brain tumor detection using color-based K means clustering segmentation”, Third International conference on intelligent information hiding and multimedia signal processing (IIH-MSP), 2007.  
+[10] N.N Gopal and M. Karnal, Diagnose brain tumor through MRI using image processing clustering algorithms such as fussy C means along with intelligent optimization techniques”, IEEE International conference on computational intelligence and computing research, 2010  
+[11] MRI BRAIN IMAGES SEGMENTATION TECHNIQUES – A REVİEW, D.SELVARAJ Department of ECE, Sathyabama University, Chennai, Tamilnadu, India R.DHANASEKARAN, Syed Ammal Engineering College, Ramanathapuram, Tamilnadu, India, D.Selvaraj et.al / Indian Journal of Computer Science and Engineering (IJCSE), Vol. 4 No.5 Oct-Nov 2013  
+[12] TCIA(The Cancer Imaging Archieve) website - https://www.cancerimagingarchive.net/  
+[13] https://www.cse.unr.edu/~bebis/CS791E/Notes/RegionGrowing.pdf  
+[14] Mancas, M., Gosselin, B., Macq, B(2005): “Segmentation using a Region Growing Thresholding,” Proceedings of the Electronic imaging Conference of the International society for optical imaging (SPIE/EI 2005), San Jose.  
+[15] Dzung L.Pharm, Chenyang Xu, Jerry L.Prince (1998): “A Survey of Current Methods in Medical Image Segmentation,” Technical Report JHU / ECE 99-01, Department of Electrical and Computer Engineering.  
+[16] Brinkmann, B.H., Manduca, A., Robb, R.A(1998): “Optimized homomorphic unsharp masking for MR grayscale inhomogeneity correction,” IEEE T. Med. Imag., 17:161–171.  
+[17] Warfield, S.,  Duda, (2001): “K-Nearest Neighbour Classification”.  
+[18] El-Sayed, A.,  El-Dahshan, Abdel-Badeeh, M. S.  Tamer, H. Y (2010): “A Hybrid Technique for Automatic MRI Brain Images Classification”, digital Signal Processing, Vol. 20, Issue 2, March 2010, pp. 433-441.  
+[19] Clarke, L. P., Velthuizen, R. P., Phuphanich, S., Schellenberg, J. D., Arrington, J. A. Silbiger, M (1993): “MRI: Stability of Three Supervised Segmentation Techniques”, Magnetic Resonance Imaging, 11: pp. 95-106, 1993.  
+[20] Zhang, K., CAO, H.X., Yan, H (2006): “Application of support vector machines on network abnormal intrusion detection”, Application Research of Computers, Vol.5, pp.98-100.  
+[21] Pham, D., Xu, C. Prince, L. (2000):“Current methods in medical image segmentation”, Annual review of Biomedical Engineering, PP. 315-337.  
+[22] Cox, E.,(2005): “ Fuzzy Modeling and Genetic Algorithms for Data mining and Exploration,” Elsevier, 2005  
+[23] Hall, L.O., Bensaid, A.M., Clarke, L.P., Velthuizen, R.P., Silbiger, M.S., Bezdek. J (1992): “A comparison of neural network and fuzzy clustering techniques in segmenting magnetic resonance images of the brain,” IEEE Trans Neural Network, Vol.3, pp.672–682    
+[24] Kang, W.X., Yang, Q.Q., Liang, R.R (2009): “The Comparative Research on Image Segmentation Algorithms”, IEEE Conference on ETCS, pp. 703-707.  
+[25] Zhu, C., Ni, C., Li, Y., Gu, G (2009): “General Tendencies in Segmentation of Medical Ultrasound Images”, International Conference on ICICSE, pp. 113-117.  
+[26] Rumelhard, D., Mcclelland, J,(1986): “Parallel Distributed Processing”, MIT Press, Cambridge, Mass.  
+[27] Jabbar, N., Mehrotra, M (2008): “Application of fuzzy neural network for image tumor description,” Proc. of World Academy of Science, Engineering and Technology; 34:575-77.  
+[28] Chapter 1 Hybrid Segmentation Methods -https://academiccommons.columbia.edu/doi/10.7916/D8D226WB/download  
+[29] Gonzalez, Rafael C., Richard E.Woods (2007): “Digital Image Processing”, Pearson Education., 3rd Edition.  
+[30] Varshney, S. S., Rajpal, N., Purwar, R (2009): “Comparative Study of Image Segmentation Techniques and Object Matching using Segmentation”, Proceeding of International Conference on Methods and Models in Computer Science, pp. 1-6.  
+[31] A Review on Automated Brain Tumor Detection and Segmentation from MRI of Brain, Sudipta Roy, Sanjay Nag, Indra Kanta Maitra, Samir Kumar Bandyopadhyay, 2013  
+[32] A REVIEW ON CURRENT MRI BRAIN TISSUE SEGMENTATION, FEATURE EXTRACTION AND CLASSIFICATION TECHNIQUES, D. SELVARAJ, R. DHANASEKARAN,2013  
+[36] S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.    
+[37] L. Zhao, K. Jia (2016). Multiscale CNNs for Brain Tumor Segmentation and Diagnosis.    
+[38] Z. Kap´as,  L. Lefkovits, L. Szil´agyi (2016). Automatic Detection and Segmentation of Brain Tumor Using Random Forest Approach.    
+[39] S. Huda, J. Yearwood, H. F. Jelinek, M. M. Hassan, G. Fortino (2016). A Hybrid Feature Selection With Ensemble Classification for Imbalanced Healthcare Data: A Case Study for Brain Tumor Diagnosis.    
 
 
