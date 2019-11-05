@@ -199,7 +199,7 @@ high-grade glioma patients and to 65 comparable scans generated using tumor imag
 [30] Varshney, S. S., Rajpal, N., Purwar, R (2009): “Comparative Study of Image Segmentation Techniques and Object Matching using Segmentation”, Proceeding of International Conference on Methods and Models in Computer Science, pp. 1-6.  
 [31] A Review on Automated Brain Tumor Detection and Segmentation from MRI of Brain, Sudipta Roy, Sanjay Nag, Indra Kanta Maitra, Samir Kumar Bandyopadhyay, 2013  
 [32] A REVIEW ON CURRENT MRI BRAIN TISSUE SEGMENTATION, FEATURE EXTRACTION AND CLASSIFICATION TECHNIQUES, D. SELVARAJ, R. DHANASEKARAN,2013  
-[32] Brain Tumor Segmentation from MRI Head Scans through GSO based FCMClustering and Region Growing Technique,P.Nagaraja1,T.Kalaiselvi,P.Sriramakrishnan,JCSE,Vol-6, Special Issue-4, May 2018 
+[33] Brain Tumor Segmentation from MRI Head Scans through GSO based FCMClustering and Region Growing Technique,P.Nagaraja1,T.Kalaiselvi,P.Sriramakrishnan,JCSE,Vol-6, Special Issue-4, May 2018 
 [36] S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.    
 [37] L. Zhao, K. Jia (2016). Multiscale CNNs for Brain Tumor Segmentation and Diagnosis.    
 [38] Z. Kap´as,  L. Lefkovits, L. Szil´agyi (2016). Automatic Detection and Segmentation of Brain Tumor Using Random Forest Approach.    
