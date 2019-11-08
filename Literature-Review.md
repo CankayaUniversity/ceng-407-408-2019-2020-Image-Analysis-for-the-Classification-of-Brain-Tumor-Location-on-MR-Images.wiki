@@ -205,5 +205,9 @@ high-grade glioma patients and to 65 comparable scans generated using tumor imag
 [37] L. Zhao, K. Jia (2016). Multiscale CNNs for Brain Tumor Segmentation and Diagnosis.    
 [38] Z. Kap´as,  L. Lefkovits, L. Szil´agyi (2016). Automatic Detection and Segmentation of Brain Tumor Using Random Forest Approach.    
 [39] S. Huda, J. Yearwood, H. F. Jelinek, M. M. Hassan, G. Fortino (2016). A Hybrid Feature Selection With Ensemble Classification for Imbalanced Healthcare Data: A Case Study for Brain Tumor Diagnosis.    
+[40] P.M. Shakeel, T.E. El. Tobely, G. Manogaran, H. Al-Feel (2019). Neural Network Based Brain Tumor Detection Using Wireless Infrared Imaging Sensor.
+[41] M.S.Alam, Md Mahbubur Rahman, Mohammad Amazad Hossain, Md Khairul Islam, Kazi Mowdud Ahmed, Khandaker Takdir Ahmed, Bikash Chandra Singh, Md Sipon Miah (2019). Automatic Human Brain Tumor Detection in MRI Image Using Template-Based K Means and Improved Fuzzy C Means Clustering Algorithm .
+[42] T. Logeswari, M. Karnan (2019). An improved implementation of brain tumor detection using segmentation based on soft computing.
+
 
 
