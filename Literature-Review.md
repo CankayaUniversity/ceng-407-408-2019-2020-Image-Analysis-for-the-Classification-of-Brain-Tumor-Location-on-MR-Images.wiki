@@ -213,7 +213,7 @@ Images
 [48] S. Kumar, C. Dabas, S. Godara (2017). Classification of Brain MRI Tumor Images: A Hybrid Approach.
 [49] C. Rao, P. Naganjaneyulu, K. Prasad (2017). Brain Tumor Detection and Segmentation Using
 Conditional Random Field
-[50]N. Bahadure, A. Ray, H. Thethi (2017). Image Analysis for MRI Based Brain Tumor Detection and Feature Extraction Using Biologically Inspired BWT and SVM
+[50] N. Bahadure, A. Ray, H. Thethi (2017). Image Analysis for MRI Based Brain Tumor Detection and Feature Extraction Using Biologically Inspired BWT and SVM
 
 
 
