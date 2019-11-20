@@ -8,6 +8,8 @@ Our project aims to develop a program which analyses the Magnetic Resonance Imag
 This system involves determining the location and type of tumor in MRI images. The algorithms used today are not sufficient in terms of speed and accuracy, we aim to improve the algorithms used within the scope of this project by combining them. In addition, since the user interface of the applications used in tumor detection is not useful enough, we aim to developing a web-based application with user friendly interface. As a result of this project, doctors can get faster and more precise results and thus improve the quality of life of patients with early diagnosis.
 
 ###   **III.** Objectives and success criteria of the project
+Objective of the project, improve the algorithms used in tumor diagnosis in MRI images and the interface of applications used in this field. Studies will be done with selected algorithms in the literature review. The first study will measure the speed and accuracy rates of selected algorithms before and after development and combination of the algorithms, with 100 data sets. If we get success we will increase the data set, else we will try another combination of algorithms to pass the currently used algorithms speed and accuracy. In each new data set, we use developed algorithms and record its result in two categories as speed and accuracy to compare them with other combination of algorithms and their results. These results will be our success criteria in this project.
+
 
 We provide a framework website that the user can see:
 * Their own information(username,their total and level scores collected by solving questions.).
@@ -15,6 +17,8 @@ We provide a framework website that the user can see:
 * Lesson pages that gives lectures about Pyhton language programming .
 
 The outcome of the website,design and efficiency will be checked and measured every week,and every time it is updated.The new updates will be discussed by every project member.
+
+
 ###   **IV.** Definitions, acronyms, and abbreviations
 Important terms and concepts are listed here.
 ### Sign Up
