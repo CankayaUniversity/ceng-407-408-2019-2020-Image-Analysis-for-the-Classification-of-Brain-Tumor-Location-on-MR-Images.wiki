@@ -16,12 +16,13 @@ Objective of the project, improve the algorithms used in tumor diagnosis in MRI 
 
 ###   **IV.** Definitions, acronyms, and abbreviations
 Important terms and concepts are listed here.
-### Sign Up
+# Sign Up
 User registers a system. In the meantime, two step verification is used.
 # Log In
 User logs in to the application.
-### Main Page
+#Main Page
 Shows Log In and Sign Up. Just for displaying recipes
+
 ###   **V.** References
 http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_Services_and_Web_Site
 
