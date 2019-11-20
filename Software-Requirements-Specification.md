@@ -8,7 +8,10 @@ Our project aims to develop a program which analyses the Magnetic Resonance Imag
 This system involves determining the location and type of tumor in MRI images. The algorithms used today are not sufficient in terms of speed and accuracy, we aim to improve the algorithms used within the scope of this project by combining them. In addition, since the user interface of the applications used in tumor detection is not useful enough, we aim to developing a web-based application with user friendly interface. As a result of this project, doctors can get faster and more precise results and thus improve the quality of life of patients with early diagnosis.
 
 ###   **III.** Objectives and success criteria of the project
-Objective of the project, improve the algorithms used in tumor diagnosis in MRI images and the interface of applications used in this field. Studies will be done with selected algorithms in the literature review. The first study will measure the speed and accuracy rates of selected algorithms before and after development and combination of the algorithms, with 100 data sets. If we get success we will increase the data set, else we will try another combination of algorithms to pass the currently used algorithms speed and accuracy. In each new data set, we use developed algorithms and record its result in two categories as speed and accuracy to compare them with other combination of algorithms and their results. These results will be our success criteria in this project. After the development of the algorithm, we provide a web-based application with user friendly interface, that is different than the currently used apps which has complexity and not easy to use. The outcome of the project, will be checked and measured in each new data set and in each updates. 
+Objective of the project, improve the algorithms used in tumor diagnosis in MRI images and the interface of applications used in this field. Studies will be done with selected algorithms in the literature review. The first study will measure the speed and accuracy rates of selected algorithms before and after development and combination of the algorithms, with 100 data sets. If we get success we will increase the data set, else we will try another combination of algorithms to pass the currently used algorithms speed and accuracy. In each new data set, we use developed algorithms and record its result in two categories as speed and accuracy to compare them with other combination of algorithms and their results. These results will be our success criteria in this project. After the development of the algorithm, we provide a web-based application with user friendly interface, that is different than the currently used apps which has complexity. By using implemented web based application user can see:
+* Patient's information
+* MR Images of the patient's, and its result(If algorithms detect a tumor in the Magnetic Resonance Image it will show its location, size and type.)
+
 
 
 ###   **IV.** Definitions, acronyms, and abbreviations
@@ -28,8 +31,9 @@ http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutoria
 
 ## **2. Current System**
 
-This is a simple website used ASP.NET and C# framework,SQL Databases and HTML,CSS,JAVASCRIPT webdesign programmes.
-We aim to use more visuallity to the website to make it look more enjoyable and fun for the users.
+In the implementation of the algorithms, we will used Phyton and Opencv in addition to VisualStudio Code and Jupyter.
+In the web-based application we will used PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programmes.
+We aim to use more visuallity to the website to make it look more enjoyable and easy to use for the users.
 
 
 ## **3. Proposed System**
