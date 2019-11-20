@@ -70,14 +70,19 @@ All the information of the user will be saved in database and will be available 
 
 ###    **d.** **Supportability**
 * The application must be run on web application.
+
 ###    **e.** **Implementation**
-* Project will be implemented in C#, using asp.net and MSsql database.
+*We will use PHP,HTML,CSS,JAVASCRIPT and Visual Studio framework in the web based application and Phyton and Opencv in addition to VisualStudio Code and Jupyter in the implementation phase of the algorithms.
+
 ###    **f.** Interface
 *We will use CSS and HTML5 for designing master page.
+
 ###    **g.** **Packaging**
 * Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
+
 ###    **h.** **Legal**
-* The project will be active after taking the copyright
+* The project will be active after taking the copyright.
+
 ###   **IV.** System models
    **a.** **Scenarios**
 
@@ -91,8 +96,6 @@ Sequence Diagram:
 
 ## **4. Glossary**
 * **abstraction**: The classification of phenomena into concepts. See also modeling.
-
-* **actor**: External entity that needs to exchange information with the system. An actor can represent either a user role or another system.
 
 * **bug**: See fault.
 
