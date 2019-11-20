@@ -62,10 +62,12 @@ All the information of the user will be saved in database and will be available 
  
 ###    **b.** **Reliability**
 * Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
-* The website will be tested with different user to ensure it is working.
+* The website will be tested with different user to ensure it has not got comlexity.
+
 ###    **c.** **Performance**
-* Register users current level and taken courses and their grade will save in the database.
-* The website should be tidy to be understandable to users.
+* Register users current patient's results and MR images will be save in the database.
+* The website should have simple interface to be understandable to users.
+
 ###    **d.** **Supportability**
 * The application must be run on web application.
 ###    **e.** **Implementation**
