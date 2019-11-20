@@ -31,8 +31,8 @@ http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutoria
 
 ## **2. Current System**
 
-In the implementation of the algorithms, we will used Phyton and Opencv in addition to VisualStudio Code and Jupyter.
-In the web-based application we will used PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programmes.
+In the implementation of the algorithms, we will use Phyton and Opencv in addition to VisualStudio Code and Jupyter.
+In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programmes.
 We aim to use more visuallity to the website to make it look more enjoyable and easy to use for the users.
 
 
@@ -41,21 +41,24 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 
 ###   **I.** Overview
 ###   **II.** Functional requirements
-User can not Access second level lessons and questions until user finishes st level and so on.
-User has to finish reading first level lectures to solve first level questions. 
-User has to finish solving 1st level questions to enter 2nd level lectures.
-So on.
-User can not get certificate until user finishes solving last level questions.
+In the web-based application:
+User can not access patient's information without logging into the system.
+Users can get detail information about tumor size and its type by clicking the detail sections.
+.
+.
+.
+.
 
 ###   **III.** Non functional requirements
- Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved.
-We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework.
-All the infomation of the user will be saved in database and will be available to only that user.
+Users should be able to logout of the system anytime they want.
+We will use PHP,HTML,CSS,JAVASCRIPT and Visual Studio framework in the web based application and Phyton and Opencv in addition to VisualStudio Code and Jupyter in the implementation of the algorithms.
+All the information of the user will be saved in database and will be available to only that user.
+
+
  ###   **a.** **Usability**
-* Every user should be able to have different pages and ID's based on their email address or user name.
-* In every level system should provide a quiz questions and the questions selected from question pool.
+* Every user should be able to have different ID's based on their email address or user name.
 * System will provide status messages to help user.
-* User should be able to see their score.
+* User should be able to see all patient's information.
  
 ###    **b.** **Reliability**
 * Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
