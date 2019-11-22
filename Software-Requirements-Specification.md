@@ -105,6 +105,8 @@ Sequence Diagram:
 The following figure shows the use case diagram for the end users using the developed method. The most common users going to use the method will be doctors.This use case diagram shows the steps doctors can perform.
 Detecting Cancerous Tumor Region Use Case Diagram:
 ![pic1](https://user-images.githubusercontent.com/40786928/69405784-a0b45780-0d11-11ea-8cd5-e8426c6d7300.png)
+
+
 **Brief Desciption Of Use Case Diagram:**
 If a patient is suspected with a brain tumor and a brain MR Image of the patient is taken.Doctor’s can input the achieved MR Image into the system and run the algorithm developed from this project.After some time.the result of the algorithms and sementation will be showed in the screen,this way doctor can have a pre-knowledge before doing diagnoses to the image,the developed methods can help and reduce time for doctor’s diagnoses.If there is no tumor found from the algorithms the screen wont show any tumor area.If there is a tumor found from the algorithm;the screen will show the region of the tumor and identify it as non-cancerous or cancerous. The doctor will give the patient his/her result of the MR Image.
 
