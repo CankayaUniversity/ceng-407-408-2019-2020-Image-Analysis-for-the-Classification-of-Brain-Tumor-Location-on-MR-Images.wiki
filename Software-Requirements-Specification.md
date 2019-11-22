@@ -27,14 +27,24 @@ http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutoria
 ###   **VI.** Overview
 In the rest of the paper we gave more detailed information about the project nd than we explained the technical terms of the project such as functional and non-functional requirements
 
-## **2. Current System**
+## **2. Overall Description**
+###   **I.** Product Perspective:
+Proposed method is for Brain Tumor MR Images.In the project we used already developed algorithms and used them as hybrid algorithm,this way algorithms will be more accurate and planned to work faster.The developed method will firstly use preprocessing algorithms as noise removal,skull removal and filtering,than it will use anhancement and segmentation algorithms to detect the tumor region after detecting the tumor region the proposed method will use another hybrid segmentation algorithm to detect if the tumor detected if cancerous or non-cancerous.These segmentation,pre-processing algorithms are algorithms og Image Processing branch.This proposed method will help doctors detecting brain tumors at early stages and play a role as secondary confirmation element.
+**II.** Development Methodology:
+For this project we will use Python and opencv.We will code in VisualStudioCode and Jupyter environments.These environments works best with pyhton and opencv.We will use ımage processing algorithms for this project.We will firstly get datasets from TCIA and Brats website(data acquisiion).Firstly we will use pre-procesing algorithms to the iamges to reduce noise.The pre-processing algorithms planned to use are tresholding and median filter,skull masking filter.Than we will use segmentation algorithms.Segmentation algorithms planned to use are:K-means,Fuzzy,SVM and Neural Network.If detecting tumor region using segmentation algorithms becomes succesfull we plan to use other segentation algorithms to detect if the tumor is cancerous or not.We will developed the algorithms both on Linus and Windows so that the code can be portable for different operating systems.Users that going to use this method should have pre-knowledge about brain tumor and should have access to it.The only users that should have access to method platform should be doctors and nurses.Also doctors/nurses should not keep the information outside as required in doctor-patient policy.
+## **3. Current System**
+**III.** User Chracteristics:
+User should have pre-knowledge about the structure and medical rsponse of brain organ
+user should be dotor or a nurse or should have access to it.
+User should only share the information with the patient.
+User should input only Brain MR Images to the system.
 
 In the implementation of the algorithms, we will use Phyton and Opencv.We will use VisualStudio Code and Jupyter editors.
 In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programmes.
 We aim to use more visuallity to the website to make it look more enjoyable and easy to use for the users.
 
 
-## **3. Proposed System**
+## **4. Proposed System**
 
 
 ###   **I.** Overview
@@ -63,7 +73,7 @@ Users can get detail information about tumor size and its type by clicking the d
 
 * After inputting the image,the result of the developed method that shows brain tumor region should take less than a minute.
 * 	The method should always follow the sequence developed:pre-processing,enhancement,segmentation.
-•	The algorithm code should be portable.Using the algorithm in different platforms should not cause any problems.
+•	The algorithm code should be portable.Using the algorithm in different operating system platforms should not cause any problems.
 •	The accuracy of the developed method should be atleast %98
  ###   **a.** **Usability**
 * Every user should be able to have different ID's based on their email address or user name.
@@ -118,7 +128,7 @@ Flow chart is planned to be closser to this example:
 
 
 
-## **4. Glossary**
+## **5. Glossary**
 * **abstraction**: The classification of phenomena into concepts. See also modeling.
 
 * **bug**: See fault.
