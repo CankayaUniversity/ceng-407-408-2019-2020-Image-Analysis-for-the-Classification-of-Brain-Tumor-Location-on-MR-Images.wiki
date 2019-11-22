@@ -33,9 +33,12 @@ Proposed method is for Brain Tumor MR Images.In the project we used already deve
 ###   **II.** Development Methodology:
 For this project we will use Python and opencv.We will code in VisualStudioCode and Jupyter environments.These environments works best with pyhton and opencv.We will use ımage processing algorithms for this project.We will firstly get datasets from TCIA and Brats website(data acquisiion).Firstly we will use pre-procesing algorithms to the iamges to reduce noise.The pre-processing algorithms planned to use are tresholding and median filter,skull masking filter.Than we will use segmentation algorithms.Segmentation algorithms planned to use are:K-means,Fuzzy,SVM and Neural Network.If detecting tumor region using segmentation algorithms becomes succesfull we plan to use other segentation algorithms to detect if the tumor is cancerous or not.We will developed the algorithms both on Linus and Windows so that the code can be portable for different operating systems.Users that going to use this method should have pre-knowledge about brain tumor and should have access to it.The only users that should have access to method platform should be doctors and nurses.Also doctors/nurses should not keep the information outside as required in doctor-patient policy.
 ### **III.** User Chracteristics:
-User should have pre-knowledge about the structure and medical rsponse of brain organ
-user should be dotor or a nurse or should have access to it.
+User should have pre-knowledge about the structure and medical response of brain organ
+
+user should be doctor or a nurse or should have access to the system.
+
 User should only share the information with the patient.
+
 User should input only Brain MR Images to the system.
 
 ## **3. Current System**
