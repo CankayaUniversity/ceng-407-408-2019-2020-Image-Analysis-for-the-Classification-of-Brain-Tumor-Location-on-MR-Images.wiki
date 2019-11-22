@@ -108,6 +108,8 @@ Detecting Cancerous Tumor Region Use Case Diagram:
 
 
 **Brief Desciption Of Use Case Diagram:**
+
+
 If a patient is suspected with a brain tumor and a brain MR Image of the patient is taken.Doctor’s can input the achieved MR Image into the system and run the algorithm developed from this project.After some time.the result of the algorithms and sementation will be showed in the screen,this way doctor can have a pre-knowledge before doing diagnoses to the image,the developed methods can help and reduce time for doctor’s diagnoses.If there is no tumor found from the algorithms the screen wont show any tumor area.If there is a tumor found from the algorithm;the screen will show the region of the tumor and identify it as non-cancerous or cancerous. The doctor will give the patient his/her result of the MR Image.
 
 ![pic2](https://user-images.githubusercontent.com/40786928/69405791-a3af4800-0d11-11ea-9ea0-c31dca37674b.png)
