@@ -82,25 +82,6 @@ All the information of the user will be saved in database and will be available 
 * The project will be active after taking the copyright.
 
 ###   **IV.** System models
-   **a.** **Scenarios**
-
-
-  * **c.** **Object model**
-
-
-Sequence Diagram:
-
-
-
-## **4. Glossary**
-* **abstraction**: The classification of phenomena into concepts. See also modeling.
-
-* **bug**: See fault.
-
-* **end user**: A role of the people who will use the delivered system.
-
-* **exit condition**: A condition that are satisfied after the completion of a use case.
-
 ## **Use Case:**
 The following figure shows the use case diagram for the end users using the developed method. The most common users going to use the method will be doctors.This use case diagram shows the steps doctors can perform.
 Detecting Cancerous Tumor Region Use Case Diagram:
@@ -116,6 +97,17 @@ If a patient is suspected with a brain tumor and a brain MR Image of the patient
 
 ## **State Chart Diagram:**
 State Chart of developed method:
-![pic3](https://user-images.githubusercontent.com/40786928/69405796-a6aa3880-0d11-11ea-8d65-061c1b94c643.png)
-![pic4](https://user-images.githubusercontent.com/40786928/69405801-a90c9280-0d11-11ea-89a5-6a833767ac98.png)
+![pic1](https://user-images.githubusercontent.com/40786928/69406663-9f842a00-0d13-11ea-89b5-e57a26d666b9.png)
+
+
+## **4. Glossary**
+* **abstraction**: The classification of phenomena into concepts. See also modeling.
+
+* **bug**: See fault.
+
+* **end user**: A role of the people who will use the delivered system.
+
+* **exit condition**: A condition that are satisfied after the completion of a use case.
+
+
 ***
