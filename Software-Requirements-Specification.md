@@ -1,7 +1,7 @@
 ## **1. Introduction**
-###  **I.** Purpose of the system
+###  **I.** Purpose of the systemtumor.
 
-During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging system. Accurate detection of brain tumor plays a vital role in the diagnosis of tumor.
+During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging system. Accurate detection of brain tumor plays a vital role in the diagnosis of 
 Our project aims to develop a program which analyses the Magnetic Resonance Images of patient under consideration and recognizes the tumor by using image processing and detects the location of tumor. With using this program, patients can get information about their MRI and disease.
 
 ###   **II.** Scope of the system
@@ -131,8 +131,10 @@ Flow chart is planned to be closser to this example:
 
 ![ftuftf](https://user-images.githubusercontent.com/40786928/69438601-615c2a00-0d56-11ea-98cc-b5997a25cf55.png)
 
+## **UML Class Diagram:**
+UML Class Diagram of developed method:
 
-
+![class diagram](https://user-images.githubusercontent.com/56434002/69463892-fcbcc180-0d8d-11ea-83ca-4dc89b00f3f2.PNG)
 
 ## **5. Glossary**
 * **abstraction**: The classification of phenomena into concepts. See also modeling.
