@@ -39,6 +39,10 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 
 ###   **I.** Overview
 ###   **II.** Functional requirements
+•	The input images should only be Brain MR Images.Inputting another organ MRI except brain MRI or inputting CT instead of MR Images will cause the algorithm to detect wrong regions or give an error.
+••	If there is no tumor in the MR Image the method should give no label or region result to the image.
+•	The information tabs should be easily readable and accurate.
+•	The system should inform the tumor area as cancerous or non-cancerous.
 In the web-based application:
 User can not access patient's information without logging into the system.
 Users can get detail information about tumor size and its type by clicking the detail sections.
@@ -48,11 +52,14 @@ Users can get detail information about tumor size and its type by clicking the d
 .
 
 ###   **III.** Non functional requirements
-Users should be able to logout of the system anytime they want.
-We will use PHP,HTML,CSS,JAVASCRIPT and Visual Studio framework in the web based application and Phyton and Opencv in addition to VisualStudio Code and Jupyter in the implementation of the algorithms.
-All the information of the user will be saved in database and will be available to only that user.
+* Users should be able to logout of the system anytime they want.
+* We will use PHP,HTML,CSS,JAVASCRIPT and Visual Studio framework in the web based application and Phyton and Opencv.
+* All the information of the user will be saved in database and will be available to only that user.
 
-
+* After inputting the image,the result of the developed method that shows brain tumor region should take less than a minute.
+* 	The method should always follow the sequence developed:pre-processing,enhancement,segmentation.
+•	The algorithm code should be portable.Using the algorithm in different platforms should not cause any problems.
+•	The accuracy of the developed method should be atleast %98
  ###   **a.** **Usability**
 * Every user should be able to have different ID's based on their email address or user name.
 * System will provide status messages to help user.
