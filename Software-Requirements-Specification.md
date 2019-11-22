@@ -40,9 +40,13 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 ###   **I.** Overview
 ###   **II.** Functional requirements
 •	The input images should only be Brain MR Images.Inputting another organ MRI except brain MRI or inputting CT instead of MR Images will cause the algorithm to detect wrong regions or give an error.
-••	If there is no tumor in the MR Image the method should give no label or region result to the image.
+
+•	If there is no tumor in the MR Image the method should give no label or region result to the image.
+
 •	The information tabs should be easily readable and accurate.
+
 •	The system should inform the tumor area as cancerous or non-cancerous.
+
 In the web-based application:
 User can not access patient's information without logging into the system.
 Users can get detail information about tumor size and its type by clicking the detail sections.
