@@ -29,7 +29,7 @@ http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutoria
 
 ## **2. Current System**
 
-In the implementation of the algorithms, we will use Phyton and Opencv in addition to VisualStudio Code and Jupyter.
+In the implementation of the algorithms, we will use Phyton and Opencv.We will use VisualStudio Code and Jupyter editors.
 In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programmes.
 We aim to use more visuallity to the website to make it look more enjoyable and easy to use for the users.
 
