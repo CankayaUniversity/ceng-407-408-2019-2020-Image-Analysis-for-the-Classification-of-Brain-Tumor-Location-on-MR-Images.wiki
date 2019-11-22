@@ -129,7 +129,8 @@ State Chart of developed method:
 
 Flow chart is planned to be closser to this example:
 
-![s](https://user-images.githubusercontent.com/40786928/69409622-5daab200-0d1a-11ea-8097-f4c658a7286e.png)
+![ftuftf](https://user-images.githubusercontent.com/40786928/69438601-615c2a00-0d56-11ea-98cc-b5997a25cf55.png)
+
 
 
 
