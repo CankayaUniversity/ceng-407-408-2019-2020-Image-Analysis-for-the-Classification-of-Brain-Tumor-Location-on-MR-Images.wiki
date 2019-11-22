@@ -110,6 +110,8 @@ If a patient is suspected with a brain tumor and a brain MR Image of the patient
 ## **State Chart Diagram:**
 State Chart of developed method:
 ![pic1](https://user-images.githubusercontent.com/40786928/69406663-9f842a00-0d13-11ea-89b5-e57a26d666b9.png)
+
+
 Flow chart is planned to be closser to this example:
 
 ![s](https://user-images.githubusercontent.com/40786928/69409622-5daab200-0d1a-11ea-8097-f4c658a7286e.png)
