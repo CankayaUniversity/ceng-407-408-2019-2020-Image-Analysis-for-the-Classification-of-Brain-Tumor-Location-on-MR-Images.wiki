@@ -104,14 +104,14 @@ Sequence Diagram:
 ## **Use Case:**
 The following figure shows the use case diagram for the end users using the developed method. The most common users going to use the method will be doctors.This use case diagram shows the steps doctors can perform.
 Detecting Cancerous Tumor Region Use Case Diagram:
-![pic1](https://user-images.githubusercontent.com/40786928/69405264-44046d00-0d10-11ea-803f-145e802eb637.png)
+![pic1](https://user-images.githubusercontent.com/40786928/69405784-a0b45780-0d11-11ea-8cd5-e8426c6d7300.png)
 **Brief Desciption Of Use Case Diagram:**
 If a patient is suspected with a brain tumor and a brain MR Image of the patient is taken.Doctor’s can input the achieved MR Image into the system and run the algorithm developed from this project.After some time.the result of the algorithms and sementation will be showed in the screen,this way doctor can have a pre-knowledge before doing diagnoses to the image,the developed methods can help and reduce time for doctor’s diagnoses.If there is no tumor found from the algorithms the screen wont show any tumor area.If there is a tumor found from the algorithm;the screen will show the region of the tumor and identify it as non-cancerous or cancerous. The doctor will give the patient his/her result of the MR Image.
 
-![pic2](https://user-images.githubusercontent.com/40786928/69405399-a2c9e680-0d10-11ea-8020-1926f5008e35.png)
+![pic2](https://user-images.githubusercontent.com/40786928/69405791-a3af4800-0d11-11ea-9ea0-c31dca37674b.png)
 
 ## **State Chart Diagram:**
 State Chart of developed method:
-![pic3](https://user-images.githubusercontent.com/40786928/69405551-0a803180-0d11-11ea-8c7a-02893f3bc91e.png)
-![pic4](https://user-images.githubusercontent.com/40786928/69405626-326f9500-0d11-11ea-92a7-1ee88061adb5.png)
+![pic3](https://user-images.githubusercontent.com/40786928/69405796-a6aa3880-0d11-11ea-8d65-061c1b94c643.png)
+![pic4](https://user-images.githubusercontent.com/40786928/69405801-a90c9280-0d11-11ea-89a5-6a833767ac98.png)
 ***
