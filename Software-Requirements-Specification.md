@@ -48,6 +48,7 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 •	The system should inform the tumor area as cancerous or non-cancerous.
 
 In the web-based application:
+
 User can not access patient's information without logging into the system.
 Users can get detail information about tumor size and its type by clicking the detail sections.
 .
