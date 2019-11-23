@@ -41,7 +41,10 @@ user should be doctor or a nurse or should have access to the system.
 User should only share the information with the patient.
 
 User should input only Brain MR Images to the system.
-
+### **IV.** Constraints:
+The system only accepts Brain MR Images,if another image is given the system gives an error and does not works correctly.
+### **V.** Risks:
+The developed system may not find the tumor region %100 accurately and computation time may not be fast enough as planned.
 ## **3. Current System**
 
 
