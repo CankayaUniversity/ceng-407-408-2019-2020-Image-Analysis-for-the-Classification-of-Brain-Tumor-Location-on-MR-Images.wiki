@@ -46,7 +46,7 @@ User should input only Brain MR Images to the system.
 
 
 In the implementation of the algorithms, we will use Phyton and Opencv.We will use VisualStudio Code and Jupyter editors.
-In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programmes.
+In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programms.
 We aim to use more visuallity to the website to make it look more enjoyable and easy to use for the users.
 
 
