@@ -26,7 +26,7 @@ http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_S
 
 http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutorial)#Web-based_Product_Information
 ###   **VI.** Overview
-In the rest of the paper we gave more detailed information about the project nd than we explained the technical terms of the project such as functional and non-functional requirements
+In the rest of the paper we gave more detailed information about the project and than we explained the technical terms of the project such as functional and non-functional requirements
 
 ## **2. Overall Description**
 ###   **I.** Product Perspective:
