@@ -53,7 +53,7 @@ The doctor pust MR Image of his/her patient into the system.The system runs the 
 
 
 In the implementation of the algorithms, we will use Phyton and Opencv.We will use VisualStudio Code and Jupyter editors.
-In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programms.
+In the web-based application we will use PHP,SQL Databases and HTML,CSS,JAVASCRIPT web-design programs.
 We aim to use more visuallity to the website to make it look more enjoyable and easy to use for the users.
 
 
