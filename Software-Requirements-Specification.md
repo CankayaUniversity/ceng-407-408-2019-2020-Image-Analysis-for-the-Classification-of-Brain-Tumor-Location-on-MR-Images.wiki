@@ -45,6 +45,10 @@ User should input only Brain MR Images to the system.
 The system only accepts Brain MR Images,if another image is given the system gives an error and does not works correctly.
 ### **V.** Risks:
 The developed system may not find the tumor region %100 accurately and computation time may not be fast enough as planned.
+
+### **VI.** Assumptions:
+The doctor pust MR Image of his/her patient into the system.The system runs the method in the right order:pre-processing,enhancement and segmentation.After executing the method,the system finds the existing tumor region properly in less than a minute.The system labels the tumor region as cancerous.The dovtor examines the Image.Doctor contact the patient and starts the treatment.
+
 ## **3. Current System**
 
 
