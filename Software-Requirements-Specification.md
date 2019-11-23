@@ -1,5 +1,5 @@
 ## **1. Introduction**
-###  **I.** Purpose of the systemtumor.
+###  **I.** Purpose of the system.
 
 During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging system. Accurate detection of brain tumor plays a vital role in the diagnosis of 
 Our project aims to develop a program which analyses the Magnetic Resonance Images of patient under consideration and recognizes the tumor by using image processing and detects the location of tumor. With using this program, patients can get information about their MRI and disease.
