@@ -2,7 +2,7 @@
 ###  **I.** Purpose of the system.
 
 During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging system. Accurate detection of brain tumor plays a vital role in the diagnosis of 
-Our project aims to develop a program which analyses the Magnetic Resonance Images of patient under consideration and recognizes the tumor by using image processing and detects the location of tumor. With using this program, patients can get information about their MRI and disease.
+our project aims to develop a program which analyses the Magnetic Resonance Images of the patient under consideration and recognizes the tumor by using image processing and detects the location of tumor. With using this program, patients can get information about their MRI and disease.
 
 ###   **II.** Scope of the system
 This system involves determining the location and type of tumor in MRI images. The algorithms used today are not sufficient in terms of speed and accuracy, we aim to improve the algorithms used within the scope of this project by combining them. In addition, since the user interface of the applications used in tumor detection is not useful enough, we aim to developing a web-based application with user friendly interface. As a result of this project, doctors can get faster and more precise results and thus improve the quality of life of patients with early diagnosis.
