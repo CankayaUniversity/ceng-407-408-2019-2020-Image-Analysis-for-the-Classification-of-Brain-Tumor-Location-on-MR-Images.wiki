@@ -79,7 +79,9 @@ Users can get detail information about tumor size and its type by clicking the d
 
 * After inputting the image,the result of the developed method that shows brain tumor region should take less than a minute.
 * 	The method should always follow the sequence developed:pre-processing,enhancement,segmentation.
+
 •	The algorithm code should be portable.Using the algorithm in different operating system platforms should not cause any problems.
+
 •	The accuracy of the developed method should be atleast %98
  ###   **a.** **Usability**
 * Every user should be able to have different ID's based on their email address or user name.
