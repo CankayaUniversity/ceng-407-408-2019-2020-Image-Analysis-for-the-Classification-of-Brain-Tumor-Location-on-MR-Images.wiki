@@ -93,8 +93,9 @@ Users can get detail information about tumor size and its type by clicking the d
  ###   **a.** **Usability**
 * Every user should be able to have different ID's based on their email address or user name.
 * System will provide status messages to help user.
-* User should be able to see all patient's information.
- 
+* User should be able to see all his/her patients information.
+* The system interface should look appealing to eye,should not be disturbing.The system should be easily readable and understandable
+
 ###    **b.** **Reliability**
 * Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
 * The website will be tested with different user to ensure it has not got comlexity.
