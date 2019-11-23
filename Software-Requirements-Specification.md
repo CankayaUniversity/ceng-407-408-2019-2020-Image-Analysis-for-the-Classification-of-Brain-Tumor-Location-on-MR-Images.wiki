@@ -7,7 +7,9 @@ This system involves determining the location and type of tumor in MRI images. T
 
 ###   **III.** Objectives and success criteria of the project
 Objective of the Project is to improve the algorithms used in tumor diagnosis in MRI images and the interface of applications used in this field. Studies will be done with selected algorithms in the literature review. The first study will measure the speed and accuracy rates of selected algorithms before and after development and combination of the algorithms, with 100 data sets in the beginning. If we become successfull detecting the tumor region, we will increase the data set, else we will try another combination of algorithms to pass the currently used algorithms speed and accuracy. In each new data set, we will use developed algorithms and record its result in two categories as speed and accuracy to compare them with other combination of algorithms and their results. These results will be our success criteria in this project. After the development of the algorithm, we provide a web-based application with user friendly interface, that is different than the currently used apps which has complexity. By using implemented web based application user can see:
+
 •	Patient's information
+
 •	MR Images of the patient's, and its results (If algorithms are able to detect a tumor in the Magnetic Resonance Image ,it will show its location, size and type.)
 
 
