@@ -119,6 +119,10 @@ Users can get detail information about tumor size and its type by clicking the d
 ###    **h.** **Legal**
 * The project will be active after taking the copyright.
 
+###    **ı.** **Portability**
+The system should be usabel in both Linus and Windows.
+
+
 ###   **IV.** System models
 ## **Use Case:**
 The following figure shows the use case diagram for the end users using the developed method. The most common users going to use the method will be doctors.This use case diagram shows the steps doctors can perform.
