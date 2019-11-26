@@ -31,10 +31,9 @@ In the rest of the paper we gave more information about the general factors that
 
 ## **2. Overall Description**
 ###   **I.** Product Perspective:
-Proposed method is for Brain Tumor MR Images. In the project we used already developed algorithms and used them as hybrid algorithm, this way algorithms will be more accurate and planned to work faster.  If detecting the tumor region becomes successful the proposed method will use another hybrid segmentation algorithm to detect if the tumor detected if cancerous or non-cancerous. These segmentation, pre-processing algorithms are algorithms of Image Processing branch. This proposed method will help doctors detecting brain tumors at early stages and play a role as secondary confirmation element.
-###   **II.** Development Methodology:
-For this project we will use Python and Opencv. We will code in VisualStudioCode and Jupyter environments. These environments works best with Python and Opencv. We will use ımage processing algorithms for this project. We will firstly get datasets from TCIA and Brats website(data acquisition).Firstly we will use pre-processing algorithms to the images to reduce noise. The pre-processing algorithms planned to use are tresholding and median filter, skull masking filter. Then we will use segmentation algorithms. Segmentation algorithms planned to use are: K-means, Fuzzy, SVM and Neural Network. If detecting tumor region using segmentation algorithms becomes successful we plan to use other segmentation algorithms to detect if the tumor is cancerous or not. We will develop the algorithms both on Linus and Windows so that the code can be portable for different operating systems. Users that going to use this method should have pre-knowledge about brain tumor and should have access to it. The only users that should have access to method platform should be doctors and nurses. Also doctors/nurses should not share the information except their patients as doctor-patient policy required.
-### **III.** User Characteristics:
+Proposed method is for Brain Tumor MR Images. After entering it's password and username to the system,user can upload the MR Image. Users can execute the developed method clicking a button.The method will use the algorithms automatically to the image.The system will execute the method in order coded,accordingly and if the tumor exists, it find the tumor area and highlight it. Afterwards, the method will detect the tumor type and the image wil be labaled as cancerous or non-cancerous. The user will also be able to see the owner of MR Image.
+ 
+### **II.** User Characteristics:
 User should have pre-knowledge about the structure and medical response of brain organ
 
 User should be doctor or a nurse or should have access to the system.
@@ -42,23 +41,22 @@ User should be doctor or a nurse or should have access to the system.
 User should only share the information with the patient.
 
 User should input only Brain MR Images to the system.
-### **IV.** Constraints:
-The system only accepts Brain MR Images, if another image is given the system gives an error and does not works correctly.
-### **V.** Risks:
-The developed system may not find the tumor region %100 accurately and computation time may not be fast enough as planned.
+### **III.** Constraints:
+The system only accepts Brain MR Images, if another image is given the system gives an error and does not work correctly.
+The system only works with specific operating systems.
+MR datasets takes large space on memory so the system might slow down.
+The user should have access to the system and should enter their username,password to login to the system.
 
-### **VI.** Assumptions:
+### **IV.** Risks:
+The developed system may not find the tumor region %100 accurately.The system might work slower than expected. This might affect user's knowledge about the tumor and the treatment. Since tumor is a critical subject tumor region should be detected properly.
+
+### **V.** Assumptions:
 The doctor puts MR Image of his/her patient into the system. The system runs the method in the right order :pre-processing, enhancement and segmentation. After executing the method, the system finds the existing tumor region properly in less than a minute. The system labels the tumor region as cancerous. The doctor examines the Image. Doctor contact the patient and starts the treatment.
 
-## **3. Current System**
 
 
-In the implementation of the algorithms, we will use Python and Opencv. We will use VisualStudioCode and Jupyter editors.
-In the web-based application we will use PHP, SQL Databases and HTML, CSS, JAVASCRIPT web-design programs.
-We aim to make the website visually appealing, we plan  to make it look more enjoyable and easy to use for the users.
 
-
-## **4. Proposed System**
+## **3. Proposed System**
 
 
 ###   **I.** Overview
