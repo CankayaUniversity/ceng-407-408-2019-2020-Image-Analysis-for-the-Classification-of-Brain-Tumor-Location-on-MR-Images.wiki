@@ -146,10 +146,7 @@ Flow chart is planned to be closer to this example:
 
 ![ftuftf](https://user-images.githubusercontent.com/40786928/69438601-615c2a00-0d56-11ea-98cc-b5997a25cf55.png)
 
-## **UML Class Diagram:**
-UML Class Diagram of developed method:
 
-![class diagram](https://user-images.githubusercontent.com/56434002/69463892-fcbcc180-0d8d-11ea-83ca-4dc89b00f3f2.PNG)
 
 ## **5. Glossary**
 * **abstraction**: The classification of phenomena into concepts. See also modeling.
