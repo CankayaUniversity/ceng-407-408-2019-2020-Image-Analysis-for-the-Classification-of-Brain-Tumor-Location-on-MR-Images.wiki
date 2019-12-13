@@ -63,7 +63,7 @@ The codes will be available for both Linux and Windows. If the codes required fo
 ###   **IV.** Communications Interfaces
 No communication interface needed.
 
-###   *3.2 ** Functional Requirements
+###   3.2  Functional Requirements
 User should be able to see the original MR Image,ımage after segmentation that shows the tumor region and image after detection tumor type.
 
 The tumor region and type should be understandable for the user.
@@ -74,7 +74,7 @@ The system should detect tumor region accurately and should detect less than a m
 
 The system should implement the algorithm properly and accordingly as; first preprocessing algorithms then segmentation algorithms.
 
-###   *3.3 ** Functional Requirements
+###   3.3  Software system attributes
 ###   **I.** Reliability
 The method will be published after, we make sure the algorithms are developed properly and the method is detection the area %100 accurately and fast enough as planned.
 ###   **II.** Avaibility
