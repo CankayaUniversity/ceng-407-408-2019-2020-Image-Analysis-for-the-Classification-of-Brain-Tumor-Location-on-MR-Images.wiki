@@ -1,130 +1,93 @@
 ## **1. Introduction**
 ###  **I.** Purpose
 
-Purpose of this document is to present,describe and give detail about the project that planned to develop a method that detects brain tumor from MR Images.During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging systems. Accurate detection of brain tumor plays a vital role in the diagnosis of brain cancer. Our project aims to develop a program which analyses the Magnetic Resonance Images of the patient under consideration and recognizes the tumor by using image processing and detects the location of tumor. By using this method, patients can get information about their results much more early. Research students, professors , teachers and all kind of people that wants to do exploration about ımage processing segmentation,artificial itelligence neural networks can get benefits from this document.
+In past few decades, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging systems. Accurate detection of brain tumor plays a vital role in the diagnosis of brain cancer. Our project aims to develop a program which analyses the Magnetic Resonance Images of the patient under consideration and recognizes the tumor by using image processing algorithms and detects the location of tumor.  By using this method, patients can get information about their results . Purpose of this document is to describe and give details about the project that planned to develop a method that detects brain tumor from MR Images. Research students, professors , teachers and all kind of people that wants to do exploration about ımage processing segmentation,artificial intelligence neural networks can get benefit from this document. This document will also be helpfull, for researchers who will do further projects about this area in the future and wants to improve the methods done so far.
 
-###   **II.** Scope of the system
-This system involves determining the location and type of tumor in MRI images.  The algorithms used today are not sufficient enough, we aim to improve the algorithms used within the scope of this project by combining them. Combining more than one image processing is called Hybrid Method. We intend to use Hybrid Method to detect whether or not brain tumor exists in MR Image and to detect brain tumor region. If the algorithm shows the tumor region properly, we plan to use another Hybrid method to detect tumor type. We want to show whether the tumor is cancerous or not. This way, the doctors will have second hand verification system. The method is planned to develop and work in both Linux and Windows.The proposed method's stages are: preprocessing, enhancement and segmentation. Preprocessing methods will reduce noise will make te image and tumor area more readable. Enhancement algorithms will make the MR Image to be more usefull for higher-level algorithms which are segmentation algorithms. Segmentation algorithms will detect tumor region area and will highlight the tumor region area.If detection of tumor area is sucessfull as planned, the method will pass to second part and detect tumor type as cancerous or not. The second part of the project is optional.  This proposed method/system will help the doctors in diagnosing brain tumors, and help the patients start early medication. In addition, since the user interface of the applications used in tumor detection is not useful enough, we aim to develop a web-based application with user friendly interface. As a result of this project, doctors can get faster and more precise results and thus improve the quality of patient’s life with early diagnosis.
+###   **II.**  Scope 
+This system involves determining the location and type of tumor in MRI images. The algorithms used today are not sufficient enough. On latest experiments, it is shown that hybrid method is one of the most successfull and proper method for image segmentation. We intend to use Hybrid Method to detect whether or not brain tumor exists in MR Image and to detect brain tumor region. If the algorithm shows the tumor region properly, we plan to use another Hybrid method to detect tumor type. We want to show whether the tumor is cancerous or not. This way, the doctors will have second hand verification system for brain tumors. Algorithms will detect and highlight the tumor region area. If detection of tumor area is sucessfull as planned, the method will pass on to second part of the project and will detect tumor type as cancerous or not. So, the second part of the project is optional. This proposed method/system will help the doctors in diagnosing brain tumors, and help the patients to start early medication/treatment. 
 
-###   **III.** Objectives and success criteria of the project
-Objective of the Project is to improve the algorithms used in tumor diagnosis in MRI images and the interface of applications used in this field. Studies will be done with selected algorithms in the literature review. The first study will measure the speed and accuracy rates of selected algorithms before and after development and combination of the algorithms, with 100 data sets in the beginning. If we become successful detecting the tumor region, we will increase the data set, else we will try another combination of algorithms to pass the currently used algorithms speed and accuracy. In each new data set, we will use developed algorithms and record its result in two categories as speed and accuracy to compare them with other combination of algorithms and their results. These results will be our success criteria in this project. After the development of the algorithm, we provide a web-based application with user friendly interface that is different than the currently used apps which has complexity. By using implemented web based application user can see:
+###   **III.** Glossary
+Medical Imaging: Medical imaging is the technique and process of creating visual representations of the interior of a body for clinical analysis and medical intervention, as well as visual representation of the function of some organs or tissues
 
-•	Patient's information
+Image processing: Image processing is a method to perform some operations on an image, in order to get an enhanced image or to extract some useful information from it. It is a type of signal processing in which input is an image and output may be image or characteristics/features associated with that image. 
 
-•	MR Images of the patient's, and its results (If algorithms are able to detect a tumor in the Magnetic Resonance Image, it will show its location, size and type.)
+Image Segmentation: Image segmentation is the process of partitioning an image into multiple segments. Image segmentation is typically used to locate objects and boundaries in images.
+
+Neural Networks: Neural networks are a set of algorithms, modeled loosely after the human brain, that are designed to recognize patterns.
+
+Hybrid Method: Using more than one image processing algorithms on an image. 
 
 
 
 
-###   **IV.** Definitions, acronyms, and abbreviations
-Important terms and concepts are listed here.                                                                             
-Sign Up: User registers a system. In the meantime, two step verification is used.            
-Log In: User logs in to the application.                                                                                  
-Main Page: Shows Log In and Sign Up. Just for displaying recipes
 
-###   **V.** References
-http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_Services_and_Web_Site
+###   **IV.** References
+[1]    http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_Services_and_Web_Site
 
-http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutorial)#Web-based_Product_Information
-###   **VI.** Overview
-In the rest of the paper we gave more information about the general factors that affect the product and its requirements and then we gave detail about these requirements and the technical terms of the project such as functional and non-functional requirements
+[2]    http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutorial)#Web-based_Product_Information
+
+[3]    https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc
+
+###   **V.** Overview
+In the first part of this document we gave a brief description about the project and explained why this document is necessary. In the second part, we gave much more detail about the project, so it can be more understandable for readers and users of this method. Third part is much more detailed; this part gives software details of the project. Third part is mostly for users, researchers who wants to use this method on their own. Third part explains and gives helpful guide for them to use this method own their own. We gave detail about functional and non-functional features of this developed method.
 
 ## **2. Overall Description**
 ###   **I.** Product Perspective:
-Proposed method is for Brain Tumor MR Images. After entering it's password and username to the system,user can upload the MR Image. Users can execute the developed method clicking a button.The method will use the algorithms automatically to the image.The system will execute the method in order coded,accordingly and if the tumor exists, it find the tumor area and highlight it. Afterwards, the method will detect the tumor type and the image wil be labaled as cancerous or non-cancerous. The user will also be able to see the owner of MR Image.
+The proposed method planned to work on both Linux and Windows operating systems. The method will work on brain MR Images only. The method will use the developed image processing algorithms already exists. We plan to use more than one image processing algorithms for detecting brain tumor area. We will use preprocessing for reducing noise on MR Images and use segmentation algorithms for detecting tumor area. The users of this method should have knowledge about medical structure of brain tumor or image segmentation or both. The code will be sharable and portable to the public after the method is published. The user can download the code on his/her computer and execute it for brain MR Images using any python editor.
  
 ### **II.** User Characteristics:
-User should have pre-knowledge about the structure and medical response of brain organ
-
-User should be doctor or a nurse or should have access to the system.
-
-User should only share the information with the patient.
-
-User should input only Brain MR Images to the system.
+The users of this method should have experience or knowledge about image segmentation and structure of brain and how it works. It is proposed that doctors in this area to use the method or research student and teachers who are interested in image processing and want to develop a project about this can do experiments with this method. It is recommended that doctors who use this method for their patients to not give the result of the method anyone other than their patients to prevent patient privacy. Users of this system should only use MR brain Images. User should know python programming language if they want to improve or test the proposed method.
 ### **III.** Constraints:
-The system only accepts Brain MR Images, if another image is given the system gives an error and does not work correctly.
-The system only works with specific operating systems.
-MR datasets takes large space on memory so the system might slow down.
-The user should have access to the system and should enter their username,password to login to the system.
+The system only accepts Brain MR Images, if another image is given the system gives an error and does not work correctly. The system only works with specific operating systems. The system is coded in Python language. This code might not work with future version of python programming.
 
 ### **IV.** Risks:
-The developed system may not find the tumor region %100 accurately.The system might work slower than expected. This might affect user's knowledge about the tumor and the treatment. Since tumor is a critical subject tumor region should be detected properly.
+We did a research about medical image processing before starting this project. We plan to choose some of these articles we read and implement them, and combine the ones that gives the best result. The risk is that the implementation of these methods can not be fast enough so we may not start the second part of this project. Also, we will use different datasets from the experiments done in articles so the algorithms and efficiency might give different results depending on datasets. Finding enough amount of datasets and finding clean, accurate datasets are the biggest obstacles for this project
 
-### **V.** Assumptions:
-The doctor puts MR Image of his/her patient into the system. The system runs the method in the right order :pre-processing, enhancement and segmentation. After executing the method, the system finds the existing tumor region properly in less than a minute. The system labels the tumor region as cancerous. The doctor examines the Image. Doctor contact the patient and starts the treatment.
-
-
+### **V.** Assumptions and Dependencies
+Future versions of python may not work with current version of python. The code of the method might have to change accordingly in the future.
 
 
-## **3. Proposed System**
 
 
-###   **I.** Overview
-###   **II.** Functional requirements
-•	The input images should only be Brain MR Images.Inputting another organ MRI except brain MRI or inputting CT instead of MR Images will cause the algorithm to detect wrong regions or give an error.
-
-•	If there is no tumor in the MR Image the method should give no label or region result to the image.
-
-•	The information tabs should be easily readable and accurate.
-
-•	The system should inform the tumor area as cancerous or non-cancerous.
-
-In the web-based application:
-
-User cannot access patient's information without logging into the system.
-Users can get detail information about tumor size and its type by clicking the detail sections.
-.
-.
-.
-.
-
-###   **III.** Nonfunctional requirements
-*  Users should be able to logout of the system anytime they want.
-*  We will use PHP,HTML,CSS,JAVASCRIPT and Visual Studio framework in the web based application and Python and Opencv.
-*  All the information of the user will be saved in database and will be available to only that user.
-
-*  After inputting the image, the result of the developed method that shows brain tumor region should take less than a minute.
-* 	The method should always follow the sequence developed: pre-processing, enhancement, segmentation.
-
-* 	The algorithm code should be portable. Using the algorithm in different operating system platforms should not cause any problems.
-
-* 	The accuracy of the developed method should be atleast %98
- ###   **a.** **Usability**
-* Every user should be able to have different ID's based on their email address or user name.
-* System will provide status messages to help user.
-* User should be able to see all his/her patients’ information.
-* The system interface should look appealing to eye,  not be disturbing. The system should be easily readable and understandable
-
-###    **b.** **Reliability**
-* Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
-* The website will be tested with different user to ensure it has not got complexity.
-
-###    **c.** **Performance**
-* Register users current patient's results and MR images will be save in the database.
-* The website should have simple interface to be understandable to users.
-
-###    **d.** **Supportability**
-* The application must be run on web application.
-
-###    **e.** **Implementation**
-*We will use PHP, HTML, CSS, JAVASCRIPT and Visual Studio framework in the web based application and Python and Opencv in addition to VisualStudioCode and Jupyter in the implementation phase of the algorithms.
-
-###    **f.** Interface
-*We will use CSS and HTML5 for designing master page.
-
-###    **g.** **Packaging**
-* Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
-
-###    **h.** **Legal**
-* The project will be active after taking the copyright.
-
-###    **ı.** **Portability**
-The system should be usable in both Linus and Windows.
+## **3. Requirements**
 
 
-###   **IV.** System models
+###   *3.1 ** Specific Requirements
+###   **I.** User Interfaces
+There is no user interfaces for this Project since there is no website or application will be developed. The Project will be open source, and anyone who wants to access the code will be able to get phyton codes.
+
+###   **II.** Hardware Interfaces
+There is no hardware interface needed.
+###   **III.** Software Interfaces
+The codes will be available for both Linux and Windows. If the codes required for Linux and Windows Works differently,two different codes for both Linux and Windows will be shared.
+###   **IV.** Communications Interfaces
+No communication interface needed.
+
+###   *3.2 ** Functional Requirements
+User should be able to see the original MR Image,ımage after segmentation that shows the tumor region and image after detection tumor type.
+
+The tumor region and type should be understandable for the user.
+
+The code should be easily readable and understandable for the user.
+
+The system should detect tumor region accurately and should detect less than a minute.
+
+The system should implement the algorithm properly and accordingly as; first preprocessing algorithms then segmentation algorithms.
+
+###   *3.3 ** Functional Requirements
+###   **I.** Reliability
+The method will be published after, we make sure the algorithms are developed properly and the method is detection the area %100 accurately and fast enough as planned.
+###   **II.** Avaibility
+ The method will be available for Linux and Windows operating systems. The code will be published and accessable for everyone to download.
+###   **III.** Performance
+The system should detect tumor region accurately and should detect less than a minute. 
+The system should implement the algorithm properly and accordingly as; first preprocessing algorithms then segmentation algorithms.
+
+###   **IV.** Portability
+The system will be usefull in both Linux and Windows.
+## **4.UML ANALYSIS MODEL**
 ## **Use Case:**
-The following figure shows the use case diagram for the end users using the developed method. The most common users going to use the method will be doctors. This use case diagram shows the steps doctors can perform.
+The following figure shows the use case diagram for the end users using the developed method. The most common users going to use the method will be doctors. This use case diagram shows the steps doctors can perform. Detecting Cancerous Tumor Region Use Case Diagram:
 Detecting Cancerous Tumor Region Use Case Diagram:
 ![pic1](https://user-images.githubusercontent.com/40786928/69405784-a0b45780-0d11-11ea-8cd5-e8426c6d7300.png)
 
@@ -147,14 +110,3 @@ Flow chart is planned to be closer to this example:
 
 
 
-## **5. Glossary**
-* **abstraction**: The classification of phenomena into concepts. See also modeling.
-
-* **bug**: See fault.
-
-* **end user**: A role of the people who will use the delivered system.
-
-* **exit condition**: A condition that are satisfied after the completion of a use case.
-
-
-***
