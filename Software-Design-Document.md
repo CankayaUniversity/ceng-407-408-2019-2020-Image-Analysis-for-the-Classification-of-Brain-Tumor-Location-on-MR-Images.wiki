@@ -1,1 +1,73 @@
-### This page includes the software design document.
+## **1. Introduction**
+###  **I.** Purpose
+This software  design  document describes the architecture and system design of a project that planned to develop a method that detects brain tumor location on MR Images. During the past few years, brain tumor segmentation in Magnetic Resonance Imaging (MRI) has become an emergent research area in the field of medical imaging systems. Accurate detection of brain tumor plays a vital role in the diagnosis of brain cancer. In past decades many experiments has been done in medical ımage processing and artificial intelligence areas for detecting brain tumor, but no one algorithm or method outpeformed other methods. There is no algorithm found that works and detects the location of brain tumor %100 accurately and has a fast computation time. So, there is no one superior method. Accuracy and computation time are 2 important compenents for medical algorithms. Since, brain tumor is critical and sensitive topic, detection of tumor needs to be done properly and correctly. Over these experiments with algorithms, it is found that neural network methods and hybrid methods gives the best result considering computation and accuracy. Researchers , students ,professors and doctors who are interested in this field, wants to have more knowledge , wants to use or tests the method proposed can get benefits from this document.
+
+###   **II.**  Scope
+For this project we want to work with medical images (MR Images) using image processing algorithms. We plan to use segmentation algorithms to detect whether brain tumor exists or not on brain MR Images. We plan to implement some of the methods used in past experiments in this field. We choose couple of experiments that gives the best results. We plan to implement these methods used on these experiments and compare their results depending on accuracy and computation time. We plan to combine these methods if possible and then we will try to improve the methods developed. This is the first phase of the project. If second base of the project becomes successful we will pass on to second phase and try to detect the type of the tumor. Second phase of the project is optional. We will also use preprocessing algorithms. MR Images carries a lot of noise which prevents the segmentation methods to work properly. These segmentation methods are used for detecting brain tumor region and noise decrease the efficiency of these methods working properly. So using preprocessing methods are necessary for this project. By using this method, doctors can get of their diagnosis verification and pre knowledge about the images. This project will also give contribution to medical image processing and artificial intelligence areas. 
+
+###   **III.** Glossary
+Magnetic Resonance Imaging: Magnetic resonance imaging is a medical imaging technique used in radiology to form pictures of the anatomy and the physiological processes of the body.
+
+Brain Tumor Segmentation: Brain tumor segmentation consists of separating the different tumor tissues (active tumor, edema and necrosis) from normal brain tissues.
+
+Image processing: Image processing is a method to perform some operations on an image, in order to get an enhanced image or to extract some useful information from it. It is a type of signal processing in which input is an image and output may be image or characteristics/features associated with that image. 
+
+Image Segmentation: Image segmentation is the process of partitioning an image into multiple segments. Image segmentation is typically used to locate objects and boundaries in images.
+
+Neural Networks: Neural networks are a set of algorithms, modeled loosely after the human brain, that are designed to recognize patterns.
+
+Hybrid Method: Using more than one image processing algorithms on an image. 
+	
+Artificial Intelligence:In computer science, artificial intelligence, sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans.
+
+###   **IV.** References
+[1]  https://sovannarith.files.wordpress.com/2012/07/sdd_template.pdf
+
+[2]  http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+###   **V.** Overview Of The Document
+This document gives techinical details of the Project planned to detect tumor region on MR Images. The first part of this document gives an overall description about the project.Tın second part we gave detailed explanation of development of the project , design of the Project and planned Schedule for this project. In thirs part we gave techinal details of the method we will develop.
+###   **VI.** Motivation
+
+We are bunch of senior students in computer engineer department who are interested in image processing. Image processing has many fields. We want to improve ourselves on medical image processing. There is no, one algorithm that outperforms other algorithms on segmenting the medical images. Medical Image processing is a challenging and educational area, so we want to develop ourselves in this field. We also want to give good contribution to the world. Doctors can use this algorithms to be helpful for them on detecting brain tumors and start early treatment. This algorithms will be helpfull to doctors. We did very large research in this field before starting the Project, we also studied phyton programming language . phyton is the most suitable language for image processing since it has special libraries for image processing. Therefor, we will use phyton programming for this project.
+
+## **2. DESIGN OVERVIEW**
+###  **2.1** Description of Problem
+There has been many image processing algorithms developed and many experiments done with these algorithms.Efficiency and accuracy of these algorithms are improved with these algorithms over the years. But, we still have long way to go to find the most successfull algorithms. Detection of required area is sensitive and critical subject in segmenting medical images. Accuracy and fast computation time is two important scales for these segmentation algorithms. Hybrid methods and neural network methods gave the best results during these experiments but still there is no algorithm or method that leaves out other methods. We plan to implement some of these algorithms and combine them, if it’s possible we also want to improve them. These methods will also help doctors in diagnosing brain tumors. Doctors will use these methods before diagnosing brain mr images and will have pre knowledge about the image and also they will get an second judgment about the image. This way their diagnose will be verified by a second person and the patients will start early treatment.
+###  **2.2** Technologies Used
+We will use pyhton programming language, we will use Opencv libraries. We plan to use Visual Studio Code and Jupyter editors.There is no other technical tool needed for this Project.
+
+###  **2.3** Architecture Design
+
+###  **2.3.1** Sequence Diagram
+![r1](https://user-images.githubusercontent.com/40786928/70815335-55580b00-1dde-11ea-9285-ce2bed24358e.png)
+The Picture above shows the squence diagram of proposed method. The user needs have an already existed brain mr image in their computer. The user then needs to download the code of our code and needs to open it in an editor that Works with pyhton programming. The person than will execute the code and the system will Show the results of the image. The system will Show the original image and image that is segmented(that shows the area of tumor). 
+
+###  **2.3.2** Activity Diagram
+![r2](https://user-images.githubusercontent.com/40786928/70815660-f0e97b80-1dde-11ea-898f-201f255f6e37.png)
+The figure above shows the activity diagram of system proposed. The user needs to put an image into the system which is called image acquisition. The image is then gonna be preprocessed to reduce the noise. The preprocessed algorithms are planned to be noise removal, filters and skull masking filter. After preprocessing, the system will use segmentation methods to detect tumor region. After using the segmentation methods, the system marks the tumor area. If there is no tumor found in the image, the system requires another image as an input. If these stages of the Project becomes succesfull; the system will implement another segmentation method that detects tumor type that detects tumor as cancerous or not cancerous.
+###  **2.3.3** Class Diagram
+![r3](https://user-images.githubusercontent.com/40786928/70815666-f34bd580-1dde-11ea-92ca-8317452e154c.png)
+
+
+
+###  **2.3.4** Entity Relationship (ER) Model
+![r5](https://user-images.githubusercontent.com/40786928/70815789-360dad80-1ddf-11ea-8e11-584d4e85ba86.png)
+
+
+
+
+###  **2.3.5** Data
+
+
+###  **2.3.6** Project Plan
+
+
+
+## **3.USE CASE REALIZATION**
+###  **3.1** Project Components
+
+
+###  **3.1.1** Brief Description of Project Components
+
+## **4.REFERENCES**
+
