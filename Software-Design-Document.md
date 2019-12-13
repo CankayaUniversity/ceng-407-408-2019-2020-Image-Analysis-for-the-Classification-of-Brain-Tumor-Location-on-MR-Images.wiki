@@ -41,10 +41,12 @@ We will use pyhton programming language, we will use Opencv libraries. We plan t
 ###  **2.3.1** Sequence Diagram
 ![r1](https://user-images.githubusercontent.com/40786928/70815335-55580b00-1dde-11ea-9285-ce2bed24358e.png)
 
+
 The Picture above shows the squence diagram of proposed method. The user needs have an already existed brain mr image in their computer. The user then needs to download the code of our code and needs to open it in an editor that Works with pyhton programming. The person than will execute the code and the system will Show the results of the image. The system will Show the original image and image that is segmented(that shows the area of tumor). 
 
 ###  **2.3.2** Activity Diagram
 ![r2](https://user-images.githubusercontent.com/40786928/70815660-f0e97b80-1dde-11ea-898f-201f255f6e37.png)
+
 
 The figure above shows the activity diagram of system proposed. The user needs to put an image into the system which is called image acquisition. The image is then gonna be preprocessed to reduce the noise. The preprocessed algorithms are planned to be noise removal, filters and skull masking filter. After preprocessing, the system will use segmentation methods to detect tumor region. After using the segmentation methods, the system marks the tumor area. If there is no tumor found in the image, the system requires another image as an input. If these stages of the Project becomes succesfull; the system will implement another segmentation method that detects tumor type that detects tumor as cancerous or not cancerous.
 ###  **2.3.3** Class Diagram
