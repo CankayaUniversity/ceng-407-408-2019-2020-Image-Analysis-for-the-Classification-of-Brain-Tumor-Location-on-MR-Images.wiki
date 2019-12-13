@@ -52,7 +52,8 @@ The figure above shows the activity diagram of system proposed. The user needs t
 ###  **2.3.3** Class Diagram
 ![r3](https://user-images.githubusercontent.com/40786928/70815666-f34bd580-1dde-11ea-92ca-8317452e154c.png)
 
-Class diagrams are used to show the classes, properties and relationships between each other in our project. There are 4 classes in our project. Patient, Original Image, Segmentation Image, Classified Image, Patient and Original Image has id.Segmentation Image has id. There is one or more instances of the relationship between the Patient and the Original Image. There is a one-to-one relationship between the Classified Image and Segmentation Image. There is a one-to-one relationship between the Segmentation Imageand the Original Image. There is one or more instances relationship between   Original Image and Patient .
+Class diagrams are used to show the classes, properties and relationships between each other in our project. There are 4 classes in our project. Patient, Original Image, Segmentation Image, Classified Image, Patient and Original Image has id.Segmentation Image has id. There is one or more instances of the relationship between the Patient and the Original Image. There is a one-to-one relationship between the Classified Image and Segmentation Image. There is a one-to-one relationship between the Segmentation Imageand the Original Image. There is one or more instances relationship between   Original Image and Patient.
+
 ###  **2.3.4** Entity Relationship (ER) Model
 ![r5](https://user-images.githubusercontent.com/40786928/70815789-360dad80-1ddf-11ea-8e11-584d4e85ba86.png)
 
