@@ -52,7 +52,7 @@ Future versions of python may not work with current version of python. The code 
 ## **3. Requirements**
 
 
-###   *3.1 ** Specific Requirements
+###   3.1  Specific Requirements
 ###   **I.** User Interfaces
 There is no user interfaces for this Project since there is no website or application will be developed. The Project will be open source, and anyone who wants to access the code will be able to get phyton codes.
 
