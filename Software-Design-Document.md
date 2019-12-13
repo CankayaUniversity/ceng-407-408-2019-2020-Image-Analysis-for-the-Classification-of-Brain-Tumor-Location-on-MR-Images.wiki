@@ -57,6 +57,9 @@ The figure above shows the activity diagram of system proposed. The user needs t
 ###  **2.3.4** Entity Relationship (ER) Model
 ![r5](https://user-images.githubusercontent.com/40786928/70815789-360dad80-1ddf-11ea-8e11-584d4e85ba86.png)
 
+In the Figure, we showed the Image Analysis for the Classification of Brain Tumor Location on MR Images
+ Entity Relationship Diagram. The ER Diagram shows Tables, Attributes, Relationships between tables. The patient and the original image has Diagnose relationship. This relationships takes data from Patient and Original Image. The original image and Segmented image has Segmentation relationship. Original Image Segmented and create Segmented Image. Segmented Image and Classified Image has Classificiton relationship. Classification of Segmented Image is applied. Classified Image and Result has relationships.
+
 
 
 
