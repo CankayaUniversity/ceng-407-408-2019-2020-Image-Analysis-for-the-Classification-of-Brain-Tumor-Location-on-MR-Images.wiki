@@ -21,9 +21,9 @@ Hybrid Method: Using more than one image processing algorithms on an image.
 Artificial Intelligence:In computer science, artificial intelligence, sometimes called machine intelligence, is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans.
 
 ###   **IV.** References
-[1]  https://sovannarith.files.wordpress.com/2012/07/sdd_template.pdf
+[1] IEEE Recommended  Practice for Software  Design Descriptions,2012, https://sovannarith.files.wordpress.com/2012/07/sdd_template.pdf
 
-[2]  http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
+[2]  IEEE Standard for Information Technology—Systems Design— Software Design Descriptions,2009 http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf
 ###   **V.** Overview Of The Document
 This document gives techinical details of the Project planned to detect tumor region on MR Images. The first part of this document gives an overall description about the project.Tın second part we gave detailed explanation of development of the project , design of the Project and planned Schedule for this project. In thirs part we gave techinal details of the method we will develop.
 ###   **VI.** Motivation
