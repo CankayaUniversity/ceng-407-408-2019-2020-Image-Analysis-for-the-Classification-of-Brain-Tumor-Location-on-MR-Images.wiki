@@ -75,6 +75,14 @@ The data to be used on the system should be brain MR images. Mr image types are 
 ![Adsız](https://user-images.githubusercontent.com/48515499/70849402-e4bcf700-1e8e-11ea-8efb-e48b1813cfa5.png)
 
 ###  **4.1.1** Brief Description of Project Components
+###  **4.1.1.1** Image Preprocessing
+ Pre-processing is a common name for operations with images at the lowest level of abstraction; both input and output are intensity images.The aim of pre-processing is an improvement of the image data that suppresses unwanted distortions or enhances some image features important for further processing(segmentation).[5] In this project,Preprocessing algorithms are used to reduce noise and distortions so that, segmentation algorithms can detect tumor region more accurately. We plan to use 3 preprocessing algorithms for this project; Median Filter, High Pass Filter, Skull Masking.
+*** Median Filter**
+The Median Filter is a non-linear digital filtering technique, often used to remove noise from an image or signal. Such noise reduction is a typical pre-processing step to improve the results of later processing.It is particularly effective at removing ‘salt and pepper’ type noise.The median filter works by moving through the image pixel by pixel,replacing each value with the median value of neighbouring pixels.The pattern of neighbours is called the "window", which slides, pixel by pixel over the entire image. The median is calculated by first sorting all the pixel values from the window into numerical order, and then replacing the pixel being considered with the middle (median) pixel value.[6][7] 
+*** High Pass Filter**
+High pass filters are also called sharpening. A high-pass filter is a filter that passes high frequencies well,but attenuates frequencies lower than the cut-off frequency. Sharpening is fundamentally a highpass operation in the
+frequency domain. There are several standard forms of highpass filters such as Ideal, Butterworth and Gaussian highpass.Gaussian filter resulted better at sharpening the images filter in past experiments.A high-pass filter can be used to make an image appear sharper.[8]
+*** Skull Masking**
 
 ## **5.REFERENCES**
 [1] DICOM Library https://www.dicomlibrary.com/dicom/
@@ -84,3 +92,11 @@ The data to be used on the system should be brain MR images. Mr image types are 
 [3]BRATS(Brain Tumor Segmentation) http://braintumorsegmentation.org/
 
 [4]kaggle https://www.kaggle.com/
+
+[5] https://www.slideshare.net/ASHI14march/image-pre-processing
+
+[6] https://en.wikipedia.org › wiki › Median_filter
+
+[7] https://www.cs.auckland.ac.nz/courses/compsci373s1c/PatricesLectures/Image%20Filtering_2up.pdf
+
+[8] https://pdfs.semanticscholar.org/9b10/febd207e92f9d362ed06286d0ba31e290fec.pdf
