@@ -65,7 +65,7 @@ In the Figure, we showed the Image Analysis for the Classification of Brain Tumo
 
 
 ###  **3.2** Data 
-The data to be used on the system should be brain MR images. Mr ımage types are usually dicom and we expect to use dicom mr images. Dıcom images usually stores the tissue of the iame, type of the iamge and information about the patient in it's format. DICOM (Digital Imaging and Communications in Medicine) is a standard for handling, storing, printing, and transmitting information in medical imaging. It includes a file format definition and a network communications protocol.[1]. We plan to get the MR images to use on the system and to implement algorithms from TCIA's[2], BRATS's[3] and kaggle's [3]websites.
+The data to be used on the system should be brain MR images. Mr ımage types are usually dicom and we expect to use dicom mr images. Dıcom images usually stores the tissue of the iame, type of the iamge and information about the patient in it's format. DICOM (Digital Imaging and Communications in Medicine) is a standard for handling, storing, printing, and transmitting information in medical imaging. It includes a file format definition and a network communications protocol.[1]. We plan to get the MR images to use on the system and to implement algorithms from TCIA's[2], BRATS's[3] and kaggle's [4] websites.
 
 ## **4.USE CASE REALIZATION**
 ###  **4.1** Project Components
@@ -75,6 +75,9 @@ The data to be used on the system should be brain MR images. Mr ımage types are
 
 ## **5.REFERENCES**
 [1] https://www.dicomlibrary.com/dicom/
+
 [2] TCIA(The Cancer Imaging Archieve) https://www.cancerimagingarchive.net/
+
 [3]BRATS(Brain Tumor Segmentation) http://braintumorsegmentation.org/
+
 [4]kaggle https://www.kaggle.com/
