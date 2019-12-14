@@ -74,7 +74,7 @@ The data to be used on the system should be brain MR images. Mr ımage types are
 ###  **4.1.1** Brief Description of Project Components
 
 ## **5.REFERENCES**
-[1] https://www.dicomlibrary.com/dicom/
+[1] DICOM Library https://www.dicomlibrary.com/dicom/
 
 [2] TCIA(The Cancer Imaging Archieve) https://www.cancerimagingarchive.net/
 
