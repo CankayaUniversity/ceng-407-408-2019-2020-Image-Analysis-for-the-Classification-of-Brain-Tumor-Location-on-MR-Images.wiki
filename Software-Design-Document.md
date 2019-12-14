@@ -34,7 +34,7 @@ We are bunch of senior students in computer engineer department who are interest
 ###  **2.1** Description of Problem
 There has been many image processing algorithms developed and many experiments done with these algorithms.Efficiency and accuracy of these algorithms are improved with these algorithms over the years. But, we still have long way to go to find the most successfull algorithms. Detection of required area is sensitive and critical subject in segmenting medical images. Accuracy and fast computation time is two important scales for these segmentation algorithms. Hybrid methods and neural network methods gave the best results during these experiments but still there is no algorithm or method that leaves out other methods. We plan to implement some of these algorithms and combine them, if it’s possible we also want to improve them. These methods will also help doctors in diagnosing brain tumors. Doctors will use these methods before diagnosing brain mr images and will have pre knowledge about the image and also they will get an second judgment about the image. This way their diagnose will be verified by a second person and the patients will start early treatment.
 ###  **2.2** Technologies Used
-We will use pyhton programming language, we will use Opencv libraries. We plan to use Visual Studio Code and Jupyter editors.There is no other technical tool needed for this project.
+We will use pyhton programming language, we will use Opencv libraries. We plan to use Visual Studio Code and Jupyter editors.We will use MySQL Server for storing database.There is no other technical tool needed for this project.
 
 ###  **2.3** Architecture Design
 
