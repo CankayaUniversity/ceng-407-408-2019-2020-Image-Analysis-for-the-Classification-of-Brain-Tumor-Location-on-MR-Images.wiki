@@ -103,6 +103,6 @@ frequency domain. There are several standard forms of highpass filters such as I
 
 [6] https://en.wikipedia.org › wiki › Median_filter
 
-[7] https://www.cs.auckland.ac.nz/courses/compsci373s1c/PatricesLectures/Image%20Filtering_2up.pdf
+[7]https://www.cs.auckland.ac.nz/courses/compsci373s1c/PatricesLectures/Image%20Filtering_2up.pdf
 
 [8] https://pdfs.semanticscholar.org/9b10/febd207e92f9d362ed06286d0ba31e290fec.pdf
