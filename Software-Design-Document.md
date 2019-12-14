@@ -71,7 +71,8 @@ The data to be used on the system should be brain MR images. Mr ımage types are
 
 ## **4.USE CASE REALIZATION**
 ###  **4.1** Project Components
-![Adsız](https://user-images.githubusercontent.com/48515499/70849278-7af01d80-1e8d-11ea-8c80-3dda4955b53a.png)
+
+![r6](https://user-images.githubusercontent.com/48515499/70849278-7af01d80-1e8d-11ea-8c80-3dda4955b53a.png)
 
 ###  **4.1.1** Brief Description of Project Components
 
