@@ -67,7 +67,7 @@ We will use MySql database server for storing database, since it is easy to use 
 
 
 ###  **3.2** Data 
-The data to be used on the system should be brain MR images. Mr ımage types are usually dicom and we expect to use dicom mr images. Dıcom images usually stores the tissue of the iame, type of the iamge and information about the patient in it's format. DICOM (Digital Imaging and Communications in Medicine) is a standard for handling, storing, printing, and transmitting information in medical imaging. It includes a file format definition and a network communications protocol.[1]. We plan to get the MR images to use on the system and to implement algorithms from TCIA's[2], BRATS's[3] and kaggle's [4] websites.
+The data to be used on the system should be brain MR images. Mr image types are usually dicom and we expect to use dicom mr images. Dıcom images usually stores the tissue of the image, type of the image and information about the patient in it's format. DICOM (Digital Imaging and Communications in Medicine) is a standard for handling, storing, printing, and transmitting information in medical imaging. It includes a file format definition and a network communications protocol.[1]. We plan to get the MR images to use on the system and to implement algorithms from TCIA's[2], BRATS's[3] and kaggle's [4] websites.
 
 ## **4.USE CASE REALIZATION**
 ###  **4.1** Project Components
