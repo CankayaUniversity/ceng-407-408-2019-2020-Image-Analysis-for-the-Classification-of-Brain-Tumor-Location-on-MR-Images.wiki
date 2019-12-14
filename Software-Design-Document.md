@@ -88,7 +88,7 @@ High pass filters are also called sharpening. A high-pass filter is a filter tha
 frequency domain. There are several standard forms of highpass filters such as Ideal, Butterworth and Gaussian highpass.Gaussian filter resulted better at sharpening the images filter in past experiments.A high-pass filter can be used to make an image appear sharper.[8]
 
 **Skull Masking**
-
+The quantitative morphometric studies of MR brain images often require a preliminary processing to isolate the brain from extra-cranial or non-brain tissues from MRI head scans, commonly referred to as skull stripping. Because the brain images that have preprocessed with automatic skull stripping eventually lead to get better segmentation of different brain regions which results for accurate diagnosis of various brain-related diseases. The brain regions must be skull-stripped prior to the application of other image processing algorithms. Moreover, skull stripping being a preliminary step, designed to eliminate non-brain tissues from MR brain images for many clinical applications and analyses, its accuracy and speed are considered as the key factors in the brain image segmentation and analysis. However, the accurate and automated skull stripping methods help to improve the speed and accuracy of prognostic and diagnostic procedures in medical applications. [9]
 
 ## **5.REFERENCES**
 [1] DICOM Library https://www.dicomlibrary.com/dicom/
@@ -106,3 +106,5 @@ frequency domain. There are several standard forms of highpass filters such as I
 [7]https://www.cs.auckland.ac.nz/courses/compsci373s1c/PatricesLectures/Image%20Filtering_2up.pdf
 
 [8] https://pdfs.semanticscholar.org/9b10/febd207e92f9d362ed06286d0ba31e290fec.pdf
+
+[9] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4879034/
