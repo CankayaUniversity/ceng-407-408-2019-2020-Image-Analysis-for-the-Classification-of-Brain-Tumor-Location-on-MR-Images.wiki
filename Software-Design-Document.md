@@ -53,27 +53,24 @@ The figure above shows the activity diagram of system proposed. The user needs t
 ![r3](https://user-images.githubusercontent.com/40786928/70815666-f34bd580-1dde-11ea-92ca-8317452e154c.png)
 
 Class diagrams are used to show the classes, properties and relationships between each other in our project. There are 4 classes in our project. We decided to store original images,segmented images and classified images at different classes so that it can be easier to implement the algorithms and show them to the user. We decided to not store preprocessed images, since preprocessing is only used to reduce nuise so that it can be easier to detect tumor region. Preprocessing is not directly related to detection of tumor.  Therefor, we have 4 classes; Patient, Original Image, Segmentation Image, Classified Image. By Original Image, we mean brain MR Images of the patients. The classes has id's as their priority keys, these priority keys defines different members of each class.The original image is directed to preprocessing than preprocessed image is directed to segmentation, then segmented image is directed to classification. This means that each original image has one segmented, classified and preprocessed image. Therefor, There is one-to-one relationship between the Original Images,Segmented Images and Classified Images. Classified ımages are results of the original ımages. Patient classes has one-to-many relationship with Original images and classified ımages since a patient can have more than one mr ımages.
-###  **2.3.4** Entity Relationship (ER) Model
+###  **2.3.4** Project Plan
+
+## **3.DATA DESIGN **
+###  **3.1** Data Description
+###  **3.1.1** Entity Relationship (ER) Model
 ![r5](https://user-images.githubusercontent.com/40786928/70815789-360dad80-1ddf-11ea-8e11-584d4e85ba86.png)
 
 In the Figure, we showed the Image Analysis for the Classification of Brain Tumor Location on MR Images
  Entity Relationship Diagram. The ER Diagram shows Tables, Attributes, Relationships between tables will be used for database. The patients, original ımages, segmented images and classified images has id's as priority keys that defines them. Image_ıd attribute is a foreign key attribute for segmented and classified images that stores original image id. We store images as binary in these tables, so that it can be easier to show the images to users. We store type of the images on original image table. The brain mr images type is usually dicom but we will get the images from different sites so we want to also store them on type attribute on original image table. Original image has isTumor attribute as bit. It becomes 0 if there is no tumor detected on segmented image, it becomes 1 if there is tumor detected on segmented image. Original Image has, isCancerous attribute, it becomes 0 if there is no tumor detected or the tumor detected is found non-cancerous on classified image, it becomes 1 if detected tumor is found cancerous.We have isSegmented and isClassified atrributes on Segmented ımage and classified image tables. isSegmented attribute becomes 1 after segmentation is complete, isClassified image becomes 1 after classification is complete. This way the sytem will be ensured to follow the steps accordingly and not to implement classification before segmentation.
 
 
+###  **3.2** Data Dictionary
+
+## **4.USE CASE REALIZATION**
+###  **4.1** Project Components
 
 
-###  **2.3.5** Data
-
-
-###  **2.3.6** Project Plan
-
-
-
-## **3.USE CASE REALIZATION**
-###  **3.1** Project Components
-
-
-###  **3.1.1** Brief Description of Project Components
+###  **4.1.1** Brief Description of Project Components
 
 ## **4.REFERENCES**
 
