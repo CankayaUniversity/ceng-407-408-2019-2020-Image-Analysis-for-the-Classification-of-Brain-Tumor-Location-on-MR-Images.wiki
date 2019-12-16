@@ -55,14 +55,16 @@ The figure above shows the activity diagram of system proposed. The user needs t
 Class diagrams are used to show the classes, properties and relationships between each other in our project. There are 4 classes in our project. We decided to store original images,segmented images and classified images at different classes so that it can be easier to implement the algorithms and show them to the user. We decided to not store preprocessed images, since preprocessing is only used to reduce nuise so that it can be easier to detect tumor region. Preprocessing is not directly related to detection of tumor.  Therefor, we have 4 classes; Patient, Original Image, Segmentation Image, Classified Image. By Original Image, we mean original brain MR Images of the patients that has not been processed with any algorithms. The classes has id's as their priority keys, these priority keys defines different members of each class.The original image is directed to preprocessing than preprocessed image is directed to segmentation, then segmented image is directed to classification. This means that each original image has one segmented, classified and preprocessed image. Therefor, There is one-to-one relationship between the Original Images,Segmented Images and Classified Images. Classified ımages are results of the original ımages. Patient classes has one-to-many relationship with Original images and classified ımages since a patient can have more than one mr ımage.
 ###  **2.3.4** Project Plan  
 ![project-plan](https://user-images.githubusercontent.com/48830408/70934056-1f20c280-204e-11ea-828f-ccdb57df5d75.png)  
-|   **Work Package**		|  **Description** 	|   **Assignee(s)**	|
-|---	|---	|---	|
-|   as	|   sad	|   sad |
-|   as	|  sad 	|  sad 	|
-|   sad	|  sad 	|  asd  |
-|   asd	| sad  	|asd   	|
-|  asd 	| asd  	|   asd	|
-|   ads	|   sad	|   asd	|
+
+| Work | Description | Assignee(s) | 
+| --- | --- | --- |
+| Writing literature review document | Researching related literature, reading and documenting articles about the algorithms that will be used in the project | Team |
+| Designing web page for project | Designing web page for publishing documents about project and team information | Team |
+| Writing SRS document | Determining and documenting software requirements for project | Team |
+| Writing SDD document | Identifying how data design and architecture design of software will be, documenting design description | Team |
+| Project report | Collecting all documents about project in a single document | Team |
+| Project presentation| Preparing presentation slide and making a demo presentation about what has been done so far| Team |
+
 ## **3.DATA DESIGN**
 ###  **3.1** Data Description
 ###  **3.1.1** Entity Relationship (ER) Model
