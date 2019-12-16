@@ -53,8 +53,16 @@ The figure above shows the activity diagram of system proposed. The user needs t
 ![rs](https://user-images.githubusercontent.com/40786928/70867516-5a0bf300-1f87-11ea-9028-cb6edc941dfa.png)
 
 Class diagrams are used to show the classes, properties and relationships between each other in our project. There are 4 classes in our project. We decided to store original images,segmented images and classified images at different classes so that it can be easier to implement the algorithms and show them to the user. We decided to not store preprocessed images, since preprocessing is only used to reduce nuise so that it can be easier to detect tumor region. Preprocessing is not directly related to detection of tumor.  Therefor, we have 4 classes; Patient, Original Image, Segmentation Image, Classified Image. By Original Image, we mean original brain MR Images of the patients that has not been processed with any algorithms. The classes has id's as their priority keys, these priority keys defines different members of each class.The original image is directed to preprocessing than preprocessed image is directed to segmentation, then segmented image is directed to classification. This means that each original image has one segmented, classified and preprocessed image. Therefor, There is one-to-one relationship between the Original Images,Segmented Images and Classified Images. Classified ımages are results of the original ımages. Patient classes has one-to-many relationship with Original images and classified ımages since a patient can have more than one mr ımage.
-###  **2.3.4** Project Plan
-
+###  **2.3.4** Project Plan  
+![project-plan](https://user-images.githubusercontent.com/48830408/70934056-1f20c280-204e-11ea-828f-ccdb57df5d75.png)  
+|   **Work Package**		|  **Description** 	|   **Assignee(s)**	|
+|---	|---	|---	|
+|   as	|   sad	|   sad |
+|   as	|  sad 	|  sad 	|
+|   sad	|  sad 	|  asd  |
+|   asd	| sad  	|asd   	|
+|  asd 	| asd  	|   asd	|
+|   ads	|   sad	|   asd	|
 ## **3.DATA DESIGN**
 ###  **3.1** Data Description
 ###  **3.1.1** Entity Relationship (ER) Model
@@ -96,7 +104,7 @@ The quantitative morphometric studies of MR brain images often require a prelimi
 
 [2] TCIA(The Cancer Imaging Archieve) https://www.cancerimagingarchive.net/
 
-[3]BRATS(Brain Tumor Segmentation) http://braintumorsegmentation.org/
+[3] BRATS(Brain Tumor Segmentation) http://braintumorsegmentation.org/
 
 [4]kaggle https://www.kaggle.com/
 
@@ -104,7 +112,7 @@ The quantitative morphometric studies of MR brain images often require a prelimi
 
 [6] https://en.wikipedia.org › wiki › Median_filter
 
-[7]https://www.cs.auckland.ac.nz/courses/compsci373s1c/PatricesLectures/Image%20Filtering_2up.pdf
+[7] https://www.cs.auckland.ac.nz/courses/compsci373s1c/PatricesLectures/Image%20Filtering_2up.pdf
 
 [8] https://pdfs.semanticscholar.org/9b10/febd207e92f9d362ed06286d0ba31e290fec.pdf
 
