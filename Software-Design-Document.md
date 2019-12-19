@@ -84,6 +84,8 @@ The data to be used on the system should be brain MR images. Mr image types are 
 ![resim](https://user-images.githubusercontent.com/40786928/71154000-9a9b9300-224b-11ea-8926-660f67247dbb.png)
 
 ###  **4.1.1** Brief Description of Project Components
+From the research we did before starting this project, we picked 3 articles as references to implement for our project. These articles explain the details very well and very understandable and explains easy to implelement algorithms. These articles mostly use k-means, fuzzy and svm. From the research we did, it shows that hybrid method with SVM shows almost as good result as Neural Networks. Therefore, we decided to use K-means and Fuzzy(Hybrid Method) and SVM. The articles we choose as references are: [12][13][14]
+
 ###  **4.1.1.1** Image Preprocessing  
 Pre-processing is a common name for operations with images at the lowest level of abstraction; both input and output are intensity images.The aim of pre-processing is an improvement of the image data that suppresses unwanted distortions or enhances some image features important for further processing(segmentation). [5] In this project, preprocessing algorithms are used to reduce noise and distortions so that, segmentation algorithms can detect tumor region more accurately. We plan to use 3 preprocessing algorithms for this project; Median Filter, High Pass Filter, Skull Masking.
 
@@ -132,3 +134,6 @@ SVM has two stages; training and testing stage. SVM trains itself by features gi
 [10] MRI BRAIN IMAGES SEGMENTATION TECHNIQUES – A REVİEW, D.SELVARAJ Department of ECE, Sathyabama University, Chennai, Tamilnadu, India R.DHANASEKARAN, Syed Ammal Engineering College, Ramanathapuram, Tamilnadu, India, D.Selvaraj et.al / Indian Journal of Computer Science and Engineering (IJCSE), Vol. 4 No.5 Oct-Nov 2013
 
 [11] Zhang, K., CAO, H.X., Yan, H (2006): “Application of support vector machines on network abnormal intrusion detection”, Application Research of Computers, Vol.5, pp.98-100.  
+[12] Mukambika P. S., Uma Rani K. IRJET. Segmentation and Classification of MRI Brain Tumor
+[13] Mamidi Srujana , Mudadla Chandini  , Ijjirythu Lavanya , R. Divyakanthi. Tumor Identification in Brain MRI Images Using Fuzzy-C-Means Algorithm
+[14]S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.
