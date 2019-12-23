@@ -86,7 +86,15 @@ The data to be used on the system should be brain MR images. Mr image types are 
 ###  **4.1.1** Brief Description of Project Components
 From the research we did before starting this project, we picked 3 articles as references to implement for our project. These articles explain the details very well and very understandable and explains easy to implelement algorithms. These articles mostly use k-means, fuzzy and svm. From the research we did, it shows that hybrid method with SVM shows almost as good result as Neural Networks. Therefore, we decided to use K-means and Fuzzy(Hybrid Method) and SVM. The articles we choose as references are: [12][13][14]
 
-###  **4.1.1.1** Image Preprocessing  
+###  **4.1.1.1** Ready Packages
+Ready packages in Python which will be used for machine learning algorithms (clustering, classification) and for image processing are listed as below:
+* Numpy: for multi-dimensional array and matrix processing (image).
+* Scipy: for optimization, linear algebra, integration and statistics.
+* Scikit-learn: for machine learning algorithms, supports most of the supervised and unsupervised learning algorithms (clustering and classification).
+* Matplotlib: for data visualization.
+* Pydicom: for dealing with MRI images.  
+
+###  **4.1.1.2** Image Preprocessing  
 Pre-processing is a common name for operations with images at the lowest level of abstraction; both input and output are intensity images.The aim of pre-processing is an improvement of the image data that suppresses unwanted distortions or enhances some image features important for further processing(segmentation). [5] In this project, preprocessing algorithms are used to reduce noise and distortions so that, segmentation algorithms can detect tumor region more accurately. We plan to use 3 preprocessing algorithms for this project; Median Filter, High Pass Filter, Skull Masking.
 
 **Median Filter**  
@@ -98,7 +106,7 @@ High pass filters are also called sharpening. A high-pass filter is a filter tha
 **Skull Masking**  
 The quantitative morphometric studies of MR brain images often require a preliminary processing to isolate the brain from extra-cranial or non-brain tissues from MRI head scans, commonly referred to as skull stripping. Because the brain images that have preprocessed with automatic skull stripping eventually lead to get better segmentation of different brain regions which results for accurate diagnosis of various brain-related diseases. The brain regions must be skull-stripped prior to the application of other image processing algorithms. Moreover, skull stripping being a preliminary step, designed to eliminate non-brain tissues from MR brain images for many clinical applications and analyses, its accuracy and speed are considered as the key factors in the brain image segmentation and analysis. However, the accurate and automated skull stripping methods help to improve the speed and accuracy of prognostic and diagnostic procedures in medical applications. [9]  
 
-###  **4.1.1.2** Image Segmentation  
+###  **4.1.1.3** Image Segmentation  
 
 **K-Means**  
 K-means clustering algorithm is the simplest unsupervised learning algorithm that can solve clustering problem. The procedure followed to classify a given set of data through a certain number of clusters is very simple. In K-means ‘K’ centres are defined, one for each cluster. These clusters must be placed far away from each other. The next step is to take a point belonging to a given data set and associate it to the nearest centre. When no point is pending, the first step is completed and early grouping is done. The second step is to recalculate ‘k’ new centroids as barycentre of the clusters resulting from the previous step. After having ‘K’ new centroids a new binding has to be done between the same data set points and the nearest new centre. A loop has been generated. As a result of this loop, the k centres change their location step by step until centres do not move any more.[10]  
@@ -106,7 +114,7 @@ K-means clustering algorithm is the simplest unsupervised learning algorithm tha
 **Fuzzy C-Means**  
 FCM clustering is an unsupervised method for the data analysis. This algorithm assigns membership to each data point corresponding to each cluster centre on the basis of distance between the cluster centre and the data point. The data point near to the cluster centre has more membership towards the particular centre. Generally, the summation of membership of each data point should be equal to one [10].  
 
-###  **4.1.1.3** Image Classification  
+###  **4.1.1.4** Image Classification  
 
 **SVM**  
 Instead of minimizing an objective function based on the training samples (such as mean square error), the SVM attempts to minimize the bound on the generalization error (i.e., the error made by the learning machine on the test data not used during training). As a result, an SVM tends to perform well when applied to data outside the training set. SVM achieves this advantage by focusing on the training examples that are most difficult to classify. These “borderline” training examples are called support vectors. The SVM classifier is based on the hyperplane that maximizes the separating margin between the two classes. The basic SVM takes a set of input data and predicts, for each given input, which of two possible classes forms the output, making it a non-probabilistic binary linear classifier. In addition to performing linear classification, SVMs can efficiently perform a non-linear classification using kernel trick, implicitly mapping their inputs into high-dimensional feature spaces. To maximize the margin between the classes its kernel is used to control the empirical risk and classification. There are many kernel functions such as linear, polynomial of degree and Radial basis function (RBF). Among these kernel functions, a radial basis function proves to be better for MRI brain images [11].  
@@ -136,4 +144,4 @@ SVM has two stages; training and testing stage. SVM trains itself by features gi
 [11] Zhang, K., CAO, H.X., Yan, H (2006): “Application of support vector machines on network abnormal intrusion detection”, Application Research of Computers, Vol.5, pp.98-100.  
 [12] Mukambika P. S., Uma Rani K. IRJET. Segmentation and Classification of MRI Brain Tumor
 [13] Mamidi Srujana , Mudadla Chandini  , Ijjirythu Lavanya , R. Divyakanthi. Tumor Identification in Brain MRI Images Using Fuzzy-C-Means Algorithm
-[14]S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.
+[14] S. R. Telrandhe, A. Pimpalkar, A. Kendhe (2016). Detection of Brain Tumor from MRI images by using Segmentation & SVM.
