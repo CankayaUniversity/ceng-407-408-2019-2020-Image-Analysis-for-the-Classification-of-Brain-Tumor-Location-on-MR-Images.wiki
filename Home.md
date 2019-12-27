@@ -17,9 +17,8 @@ Our project aims to develop a program which analyses the Magnetic Resonance Imag
 
 ***
 
-* **Advisor:** [Faris Serdar Taşel](mailto:fst@cankaya.edu.tr)
-* **Co-Advisor:** [Roya Choupani](mailto:roya@cankaya.edu.tr)
-
+* **Advisor:**  [Roya Choupani](mailto:roya@cankaya.edu.tr)[Faris Serdar Taşel](mailto:fst@cankaya.edu.tr)
+* **Co-Advisor:** [Faris Serdar Taşel](mailto:fst@cankaya.edu.tr)
 ***
 
 ### Contents
