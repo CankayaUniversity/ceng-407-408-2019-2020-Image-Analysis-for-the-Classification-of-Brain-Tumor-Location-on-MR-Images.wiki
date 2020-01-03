@@ -1,1 +1,1 @@
-[project report407.pdf](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4016260/project.report407.pdf)
+[project report407.pdf](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4018761/Project.report.2-converted.4.pdf)
