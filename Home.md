@@ -29,3 +29,5 @@ Our project aims to develop a program which analyses the Magnetic Resonance Imag
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Software-Requirements-Specification)  
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Software-Design-Document)
 * [407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4018761/Project.report.2-converted.4.pdf)
+* [407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4051355/Project_Presentation11.pptx)
+
