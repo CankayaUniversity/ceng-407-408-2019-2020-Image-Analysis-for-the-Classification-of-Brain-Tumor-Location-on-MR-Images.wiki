@@ -32,74 +32,82 @@ The specific drawbacks to use that approach are-Manual intervention is often nee
  
 **Classifiers:**
 - **KNN K-Nearest Neighbour (k-NN):**
-K-NN classification technique is the simplest technique that provides good classification accuracy [17]. The k-NN algorithm is based on a distance function and a voting function in k-Nearest Neighbours, the metric employed is the Euclidean distance [18]. The k-NN has higher accuracy and stability for MRI data than other common statistical classifiers, but has a slow running time [19]. The segmentation steps of k-NN are:  
-  - **Step1:** Determine k value   
-  - **Step2:** Calculate distance between the query instance and the training samples  
-  - **Step3:** Sort the distance based on the kth minimum distance  
-  - **Step4:** Assign the majority class  
-  - **Step5:** Determine the class  
-  - **Step6:** Segment the brain abnormalities [11]  
+ K-NN is the simplest technique that gives good classification accuracy [17][18]. The k-NN has greater accuracy and reliability for MRI results than most the mathematical classifiers but a slow run time[19]. The phases to section k-NN are:
 
-- **SVM (Support Vector Machine):**
-Instead of minimizing an objective function based on the training samples (such as mean square error), the SVM attempts to minimize the bound on the generalization error (i.e., the error made by the learning machine on the test data not used during training). As a result, an SVM tends to perform well when applied to data outside the training set. SVM achieves this advantage by focusing on the training examples that are most difficult to classify. These “borderline” training examples are called support vectors. The SVM classifier is based on the hyperplane that maximizes the separating margin between the two classes. The basic SVM takes a set of input data and predicts, for each given input, which of two possible classes forms the output, making it a non-probabilistic binary linear classifier. In addition to performing linear classification, SVMs can efficiently perform a non-linear classification using kernel trick, implicitly mapping their inputs into high-dimensional feature spaces. To maximize the margin between the classes its kernel is used to control the empirical risk and classification. There are many kernel functions such as linear, polynomial of degree and Radial basis function (RBF). Among these kernel functions, a radial basis function proves to be better for MRI brain images [20].   
-SVM has two stages; training and testing stage. SVM trains itself by features given as an input to its learning algorithm. During training SVM selects the suitable margins between two classes. Features are labeled according to class associative with particular class. Artificial neural network has a few issues having local minima and number of neurons selection for each problem. In order to resolve this problem SVM occupies no local minima and overhead to neurons selection by initiating the idea of hyper planes [11].
+  - **Step1:** Specify the  k value
+  - **Step2:** Calculate the difference between all the instruction samples and the question instance
+  - **Step3:** Filter the distance by the minimum distance kth
+  - **Step4:** Assign the class of plurality to
+  - **Step5:** Decide that category
+  - **Step6:** Segment the abnormalities in the brain [11]
+ 
+
+- **SVM (Support Vector Machine):** 
+Instead of minimizing an objective function based on the training samples (such as mean square error), the SVM tries to minimize the constraint of the generalization mistake (i.e. the error produced by the learning machine on the test data not used during training).As a result, when applied to data outside the training set an SVM tends to perform well. SVM retains this benefit by concentrating on the most difficult to identify training cases. Some examples of "borderline" preparation are called support vectors.The SVM classifier is based on the hyperplane which maximizes the margin of separation between the two classes. The simple SVM takes a set of input data, and determines which of two possible classes forms the output for each given input, making it a non-probabilistic linear binary classifier. In addition to performing linear classification, SVMs can perform an effective non-linear classification using kernel trick, mapping their inputs into high-dimensional feature spaces implicitly.To maximize the margin between categories, the empirical risk and classification is managed using its kernel. There are many kernel functions such as linear, degree polynomial, and Radial Basis (RBF) function.  To maximize the margin between categories, the empirical risk and classification is managed using its kernel. There are many kernel functions such as linear, degree polynomial, and Radial Basis (RBF) function. [20].
+SVM has two phases; a stage of training and testing. SVM trains itself by features that its learning algorithm is given as an input. SVM selects the right margins between two groups during training. Features are labelled with particular class according to class associative. Artificial neural network has a few problems with local minima and number of selected neurons for each question. To solve this problem, SVM does not occupy local minima and neuron selection overhead by introducing the concept of hyper planes[11 ].
+
    
 **Clustering:**
-A Clustering is one of the most useful techniques in MRI Segmentation, where it classifies pixels into classes, without knowing previous information or training. It classifies pixels with highest probability into the same class. Clustering technique training is done by using pixel features with properties of each class [21][11].  
-  
-- **K-Means:** K-means clustering algorithm is the simplest unsupervised learning algorithm that can solve clustering problem. The procedure followed to classify a given set of data through a certain number of clusters is very simple. In K-means ‘K’ centres are defined, one for each cluster. These clusters must be placed far away from each other. The next step is to take a point belonging to a given data set and associate it to the nearest centre. When no point is pending, the first step is completed and early grouping is done. The second step is to recalculate ‘k’ new centroids as barycentre of the clusters resulting from the previous step. After having ‘K’ new centroids a new binding has to be done between the same data set points and the nearest new centre. A loop has been generated. As a result of this loop, the k centres change their location step by step until centres do not move any more.   
-Algorithmic steps for K-means clustering:  
-Let X = {x1, x2, x3, ....xn} be the set of data points and V = { v1, v2, v3, ....vc } be the set of centres. 
-  - **Step1:** Randomly select ‘c’ cluster centres 
-  - **Step2:** Calculate the distance between each data point and cluster centres.  
-  - **Step3:** Assign the data point to the cluster centre whose distance from the cluster centre is minimum of all the cluster centres.  
-  - **Step4:** Recalculate the new cluster centre using  
-  ![rs1](https://user-images.githubusercontent.com/40786928/68040277-144ce100-fcdf-11e9-890c-f4816ab53418.png) where ‘Ci’ represents the number of data points in ith cluster.  
-  - **Step5:** Recalculate the distance between each data point and newly obtained cluster centres.  
-  - **Step6:** If no data point was reassigned then stop, otherwise repeat from step 3. K-means algorithm is fast, robust and easier to understand. It also gives better result when data set are well separated from each other. But, if there are 2 highly overlapping data then k-means will not be able to resolve that there are 2 clusters [11].  
+A clustering is one of MRI's most effective segmentation techniques, where pixels are clustered into groups without prior information or preparation. That classifies pixels of the highest probability into the same class. Education in clustering technique is done using pixel characteristics with properties of each class [21][11].
 
-- **Fuzzy C-Means:** FCM clustering is an unsupervised method for the data analysis. This algorithm assigns membership to each data point corresponding to each cluster centre on the basis of distance between the cluster centre and the data point. The data point near to the cluster centre has more membership towards the particular centre. Generally, the summation of membership of each data point should be equal to one [11].   
-Algorithmic steps for fuzzy C-means clustering:    
- Let X = {x1, x2, x3, ....xn}be the set of data points and  
- V = { v1, v2, v3, ....vc}be the set of cluster centres. 
-  - **Step1:** Randomly select ‘c’ cluster centres   
-  - **Step2:** Calculate the fuzzy membership ‘µij’ using the equation   
+- **K-Means:** K-means clustering algorithm is the simplest unsupervised learning algorithm able to solve the problem of clustering. The method followed is very easy for classifying a given set of data through a certain number of clusters. Centers are identified in K-means ' K, ' one for each cluster. Such clusters must be located far from each other. The next step is to take a point that belongs to a set of data and align it with the nearest centre.  The first phase is completed when no stage is pending, and early grouping is finished. The second step is to recalculate ' k ' new centroids as the resulting barycenter of the clusters from the previous step.  Since making ' K ' new centroids, there must be a new connection between the same data setpoints and the nearest new centre. A loop was formed. As a result of this process, the k centers are gradually changing their position until centers are no longer moving. Algorithmic steps for K-means clustering:
+Let X = {x1, x2, x3, ....xn} be the set of data points and V = { v1, v2, v3, ....vc } be the set of centres.
+-**Step1:** Select ' c ' Cluster Centers at random
+-**Step2:** Calculate the distance between each Cluster and Data Point.
+-**Step3:**.Assign the data point to the cluster center which has a minimum distance from the cluster center of all cluster centres.
+-**Step4:** Recalculate the new cluster centre using
+ where ‘Ci’ represents the number of data points in ith cluster.
+-**Step5:** Recalculate the distance from each data point to newly acquired cluster centres.
+-**Step6:**. But, if there are 2 highly overlapping data then k-means will not be able to resolve that there are 2 clusters [11].If no data point has been reassigned then stop again, otherwise repeat phase 3. K-means algorithm is simple, sturdy and easy to understand. It also performs better when data set is well isolated from one another. Nonetheless, if there are 2 strongly overlapping data then k-means can not address that there are 2 clusters[11 ].
+
+  
+
+- **Fuzzy C-Means:**   FCM clustering is an unmonitored method for the analysis of data. This algorithm assigns membership on the basis of distance between the cluster center and the data point to each data point corresponding to each cluster centre. The data point near the cluster center is more connected to the particular node. In general, the membership description for each data point should be equal to one [11].
+Algorithmic measures for clustering the fuzzy C-means:
+Let X = {x1, x2, x3, ....xn}be the set of data points and
+V = { v1, v2, v3, ....vc}be the set of cluster centres.
+
+  - **Step1:**  Select ' c ' Cluster Centers at random
+   -**Step2:** Calculate the fuzzy ' μij ' membership using the equation
   ![rs2](https://user-images.githubusercontent.com/40786928/68040287-1878fe80-fcdf-11e9-89f3-cfff8054b4d6.png)  
-  - **Step3:** Compute the fuzzy centres ‘vj’ using   
+  - **Step3:** Using ' vj ' to compute the fuzzy centers
+  
   ![rs3](https://user-images.githubusercontent.com/40786928/68040294-1ca51c00-fcdf-11e9-890d-8618aeb68f97.png)  
-  - **Step4:** Repeat Step2 and Step3 until the minimum ‘J’ value is achieved or  
+  - **Step4:**  Repeat Step2 and Step3 until the minimum ‘J’ value is achieved or
+
   ![rs4](https://user-images.githubusercontent.com/40786928/68040303-2038a300-fcdf-11e9-81f0-8bfdb163b519.png) where;  
   ![rs5](https://user-images.githubusercontent.com/40786928/68040309-23cc2a00-fcdf-11e9-8bed-3eaa19132548.png)  
   ![rs5 2](https://user-images.githubusercontent.com/40786928/68040312-275fb100-fcdf-11e9-8b13-34f818c34ea8.png)
     
-The first loop of the algorithm calculates membership values for the data points in clusters and the second loop recalculates the cluster centres using these membership values. When the cluster centre stabilizes the algorithm ends. The FCM algorithm gives best result for overlapped data set and also gives better result than k-means algorithm. Here, the data point can belong to more than one cluster centre.  
-The main drawback of FCM is:  
- - The sum of membership value of a data point xi in all the clusters must be one but the outlier points has more membership value. So, the algorithm has difficulty in handling outlier points.  
- - Due to the influence of all the data members, the cluster centres tend to move towards the centre of all the data points [22]. It only considers image intensity thereby producing unsatisfactory results in noisy images [Hall et al. (1992)]. A bunch of algorithms are proposed to make FCM robust against noise and in homogeneity but it’s still not perfect.  
+The algorithm's first loop determines membership values for cluster data points, and using these membership values, the second loop recalculates the cluster centres.The FCM algorithm provides the best result for overlapping data set and also performs better than the k-means algorithm. The data point can be a member of more than one cluster center here. FCM's biggest drawback is:
+In all clusters, the sum of the membership value of a data point xi must be one but the outer points have more membership value. So, the algorithm has trouble handling outlier points.
+The cluster centers tend to move towards the middle of all data points because of the presence of all group members[22 ]. This considers only the strength of the image while generating unsatisfactory results in noisy images.. A bunch of algorithms are proposed to make FCM stable and homogeneous against noise, but it is not yet perfect.
 
-- **Adaptive Fuzzy Clustering:** The adaptive fuzzy clustering algorithm [22] is a modified version of standard FCM. The membership values in this method are calculated using equation:  
-![rs6](https://user-images.githubusercontent.com/40786928/68040581-a9e87080-fcdf-11e9-8fca-99b14000703d.png)  
 
-This algorithm is efficient in handling data with outlier points. In comparison with FCM algorithm it gives very low membership for outlier points [22].
+- **Adaptive Fuzzy Clustering:** : A modified version of regular FCM is the adaptive fuzzy clustering algorithm[22 ]. In this process the membership values are determined using equation:
+![rs6](https://user-images.githubusercontent.com/40786928/68040581-a9e87080-fcdf-11e9-8fca-99b14000703d.png)
+  
+This algorithm is efficient in handling outlier points of data. This gives very low membership for outlier points compared with the FCM algorithm[22].
 
-**Artificial Neural Network:** Neural Network based segmentation is totally different from conventional segmentation algorithms. In this, an image is firstly mapped into a Neural Network. Where every Neuron stands for a pixel [24], thus image segmentation problem is converted into energy minimization problem. The neural network was trained with training sample set in order to determine the connection and weights between nodes. Neural network segmentation includes two important steps feature extraction and image segmentation based on neural network. Feature extraction is very crucial as it determines input data of neural network [25], firstly some features are extracted from the images, such that they become suitable for segmentation and then they were the input of the neural network. All of the selected features compose of highly non-linear feature space of cluster boundary. Neural network based segmentation have three basic characteristics:  
- 1. High parallel ability and fast computing [24].   
- 2. Improve the segmentation results when the data deviates from the normal situation [24].  
- 3. Reduced requirement of expert intervention during the image segmentation process. However there are some drawbacks of neural networks based segmentation either, such as:  
-    - Some kind of segmentation information should be known beforehand. 
-    - Neural network should be trained using learning process beforehand [24].   
-    - Period of training may be very long, and overtraining should be avoided at the same time.  
 
-Based on the architecture, Artificial Neural Network can be grouped into 2 categories: 
- 1. Feed-Forward Network  
- 2. Feed-Backward Network or Recurrent Network  
-
-In feed-forward network, the neurons are arranged in layers that have unidirectional connections between them. Feed forward networks produce only one set of output values. It is called as static network because, the output values does not depend on previous output values. The output values are produced only based on current input. Feed forward network is also called as memoryless network. In feedback network, the neurons are arranged in layers that have bidirectional connections between them. Feedback networks produce a set of values which is updated based on the output values fed. Feedback network is also known as dynamic network because the output values depend up on the previous state values [11].  
-
-- **Back Propagation Algorithm:** Back Propagation algorithm [26] is used in layered feedforward ANN. This algorithm works for feed-forward networks with continuous output. In this network, the neurons are organized in layers and send their signals in the forward direction. The errors generated are propagated in the backward direction. The network receives the input by neurons in the input layer and the output of the network is given by the neurons on an output layer. The network consists of one or more intermediate hidden layers. Supervised learning is used in Back Propagation algorithm i.e., Examples of both the input and the output to be computed is given to the algorithm. The error between the input and the computed output is calculated.  The network is trained with random weights and later the weights are adjusted to get the minimal error. The network will be perfect if the error is minimal. In back propagation, the weights and thresholds are changed each time an example is presented, such that the error gradually reduces. This is repeated until there is no change in the error [11].
-MR image segmentation based on feed forward neural networks relies heavily on the training set used for their supervised training. The training set is constructed by selecting feature vectors from a single MR image or an ensemble of MR images and reflects the judgment of the human experts who assign labels to the feature vectors according to the tissues they represent [11][27].  
+**Artificial Neural Network:** Segmentation based on Neural Network is completely different from traditional segmentation algorithms. In this, an image is transformed into a Neural Network at first. Where each Neuron stands for a pixel[24 ], the problem of image segmentation is thus translated into a problem of energy minimisation. With training sample collection, the neural network was trained to determine the relation and weights between nodes Segmentation of the neural network involves two important steps: extraction and image segmentation based on the neural network. FEature extraction is very important because it decides the input data of the neural network[25 ], first of all some features are extracted from the images so that they are appropriate for segmentation and then the neural network input .All of the features selected are composed of cluster boundary highly non-linear feature space. Neural segmentation based on a network has three basic characteristics:
+Strong parallel efficiency and swift computing[24 ].
+Improve the effects of segmentation when the data deviates from standard situation[24 ].
+Reduced need for expert input during process of image segmentation. However there are other drawbacks to segmentation based on neural networks, such as:
  
-**Hybrid Techniques:** Methods for performing segmentations vary widely depending on the specific application, imaging modality, body region and other factors. There is currently no single segmentation method that can yield acceptable results for every medical image. Combining several segmentation techniques together to form a hybrid framework can sometimes significantly improve the segmentation performance and robustness comparing to each individual component. The hybrid segmentation approach integrates boundary-based and region-based segmentation methods that amplify the strength but reduce the weakness of both approaches [28]. 
+Some kind of information regarding segmentation should be known in advance.
+Neural network should be educated in advance using learning process[24 ].
+Training cycles can be very long, and at the same time, overtraining should be avoided.
+Artificial Neural Network can be divided into two groups, depending on the architecture:
+Feed-Forward Network
+Feed-Backward Network or Recurrent Network
+The neurons are organized in layers in feed-forward network which have unidirectional connections between them. Feed forward networks only generate one set of values for output. It is known as a static network because the values of the output do not depend on previous values of output. The output values are generated using current input only. Sometimes called memoryless network feed forward network. The neurons are organized in layers in feedback network which have bidirectional connections between them. Feedback networks generate a set of values that are modified based on the fed outputs. Also known as a dynamic network is the feedback network, because the output values depend on the previous state values[11 ].
+
+
+- **Back Propagation Algorithm:**Back Propagation algorithm [ 26 ] is used in feedforward layered ANN. This algorithm operates with continuous performance for the feed-forward networks. The neurons are arranged in layers in this network and transmit their signals in the direction toward. The induced errors are propagated in the backward direction. The network receives input by neurons in the input layer and the output of the network on an output layer is supplied by the neurons. The Network consists of one or more secret intermediate layers.Supervised learning is used in the Back Propagation Algorithm, i.e. the algorithm is given examples of both the input and the output to be measured. Failure is calculated between input and estimated output. The network is equipped with random weights and the weights are changed later in order to get the minimum error. If the error is minimal the network will be perfect. Through back propagation, each time an example is introduced the weights and thresholds are modified, so that the error slowly reduces.That is repeated until the error [ 11 ] does not shift. Based on feed forward neural networks, MR image segmentation relies heavily on the training set used for their supervised training.The training set is constructed by selecting feature vectors from a single MR image or an ensemble of MR images and represents the judgment of the human experts assigning labels to the feature vectors according to the tissues they represent[11][27].
+
+**Hybrid Techniques:** Depending on the specific procedure, imaging modality, body area and other variables, methods for conducting segmentations vary greatly. There is currently no specific method of segmentation which can yield acceptable results for every medical image. Combining several segmentation techniques together to create a hybrid system can sometimes dramatically improve the performance and robustness of the segmentation compared to each individual unit.The hybrid segmentation approach integrates boundary and regional segmentation methods which amplify the strength but reduce the weakness of both approaches.[28]. 
+
 ![rs7](https://user-images.githubusercontent.com/40786928/68040692-e1efb380-fcdf-11e9-86e4-87807d597c27.png) [11]
 
 ### Related Literature
@@ -152,15 +160,16 @@ Twenty state-of-the tumor segmentation algorithms were applied to a set of 65 mu
 high-grade glioma patients and to 65 comparable scans generated using tumor image simulation software [47]. (BRATS) Different algorithms worked best for different sub-regions (reaching performance comparable to human inter-rater variability), but that no single algorithm ranked in the top for all sub-regions simultaneously. In whole tumor sensivity and specificity is better in Zahao method than other methods, but performance of Bauer is better than others. This benchmark cannot answer the question of what algorithm is overall “best” for glioma segmentation. They found that no single algorithm among the ones tested ranked in the top five for all three subtasks. Hamamci and Geremia performed comparably in the “off-site” and the “on-site” challenges, while the other algorithms performed significantly better in the “off-site” test than in the previous “on-site” evaluation. No single method performed best for all tumor regions considered. Their performance and sensitivity is changed from side to side.  
 
 ### Comparisons and Conclusions  
-- Edge detection methods require a balance between detecting accuracy and noise immunity. If the level of detecting accuracy is too high, noise may bring in fake edges making the outline of images unreasonable and if the degree of noise immunity is too excessive [24], some parts of the image outline may get undetected and the position of objects may be mistaken. Thus, edge detection algorithms are suitable for images that are simple and noise-free as well often produce missing edges or extra edges on complex and noisy images [30][11].  
-- Compared to edge detection method, segmentation algorithms based on region are relatively simple and more immune to noise [24]. Edge based methods partition an image based on rapid changes in intensity near edges whereas region based methods such as region growing,watershed and snakes, partition an image into regions that are similar according to a set of predefined criteria [11].  
-- In region growing methodologies are not standard methods for validate segmentation; the main problem is quality of segmentation in the border of tumor. This methods are good for homogeneous tumor but not for heterogeneous tumor [31].  
-- Classification based segmentation algorithms (K-NN, SVM, Bayers) segments tumor accurately and produce good results for large data set but undesirable behaviors can occur in case of where a class is under represented in training data [31].   
-- Clustering algorithms (K-means, Fuzzy, Hierarchical clustering) performs very simple, fast and produce good results for non-noise image but for noise images it leads to serious inaccuracy in the segmentation [31]. This could be solved by using accurate pre-processing algorithms (filtering, skull masking) before segmentation.  
-- Neural networks  performs little better on noise field and no need of assumption of any fundamental data allocation but learning process is the biggest disadvantage of it [31]. 
-- BPN (Back Propogation Neural Network) classifier with increase in nodes gives fast and accurate classification that can be effectively used for segmenting MRI brain images with high level of accuracy and the log sigmoid function is the best activation function for the medical image recognition application [32].  
-- SVM can classify the brain image as normal or abnormal more accurately than SOM (Self-organizing maps) neural network [32].   
-- It is concluded that Hybrid methods are better than using just one method. BPN Neural network, SVM, Fuzzy, K-means can be used for Hybrid Segmentation.  
+-Side detection methods require a compromise between accuracy detection and sensitivity to the noise. If the detection accuracy level is too high, noise may lead to false edges making the outline of images incorrect and if the degree of noise tolerance is too excessive[24 ], some parts of the outline of the image may become undetected and the location of the objects may be mistaken. Therefore, edge detection algorithms are suitable for simple and noise-free images, and often generate missing edges or additional edges on complex and noisy images.[30][11].
+The region-based segmentation algorithms are relatively simple and more resistant to noise compared to the edge detection method [24].Edge-based methods divide an image based on rapid changes in intensity close to edges while area-based methods such as region production, watershed and snakes divide an image into regions similar to a collection of predefined criteria[11 ].
+-In region-widening methodologies are not standard methods for validating segmentation; the main problem is the consistency of the tumor boundary segmentation. Such approaches are perfect for tumor homogeneity but not for tumor heterogeneity [ 31 ].
+-Classification-based segmentation algorithms (K-NN, SVM, Bayers) accurately tumor segments and yield good results for large data set, but undesirable behaviors can occur where a class is under-represented in the training data[31 ].
+-Clustering algorithms (K-means, Fuzzy, Hierarchical clustering) work very quick, fast and produce good results for non-noise images but for noise images it results in serious segmentation inaccuracies[31 ]. This can be achieved by using precise pre-processing algorithms (filtering, masking of the skull) before segmentation.
+-Neural networks perform no better in the field of noise and no need to presume any fundamental allocation of data, but the greatest drawback is the learning process[31 ].
+-BPN (Back Propogation Neural Network) node-increasing classifier provides fast and accurate classification that can be used effectively to segment high-precision MRI brain images, and the log sigmoid function is the best activation mechanism for medical image recognition applications[32 ].
+-SVM can rank the brain image more accurately as normal or abnormal than the neural network SOM (Self-organizing maps)[32 ].
+-Hybrid approaches are concluded to be better than using only one method. For Hybrid Segmentation BPN Neural network, SVM, Fuzzy, K-means can be used.
+
 ### References  
 [1] Kekre, H. B., Tanuja K. Sarode., Saylee M. Gharge (2009):"Detection and Demarcation of Tumor using Vector Quantization in MRI images", IJEST, Vol: 1, No: 2, pp: 59-66.  
 [2] MRI Basics- https://my-ms.org/mri_basics.htm  
