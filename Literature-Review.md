@@ -162,13 +162,21 @@ high-grade glioma patients and to 65 comparable scans generated using tumor imag
 ### Comparisons and Conclusions  
 -Side detection methods require a compromise between accuracy detection and sensitivity to the noise. If the detection accuracy level is too high, noise may lead to false edges making the outline of images incorrect and if the degree of noise tolerance is too excessive[24 ], some parts of the outline of the image may become undetected and the location of the objects may be mistaken. Therefore, edge detection algorithms are suitable for simple and noise-free images, and often generate missing edges or additional edges on complex and noisy images.[30][11].
 The region-based segmentation algorithms are relatively simple and more resistant to noise compared to the edge detection method [24].Edge-based methods divide an image based on rapid changes in intensity close to edges while area-based methods such as region production, watershed and snakes divide an image into regions similar to a collection of predefined criteria[11 ].
+
 -In region-widening methodologies are not standard methods for validating segmentation; the main problem is the consistency of the tumor boundary segmentation. Such approaches are perfect for tumor homogeneity but not for tumor heterogeneity [ 31 ].
+
 -Classification-based segmentation algorithms (K-NN, SVM, Bayers) accurately tumor segments and yield good results for large data set, but undesirable behaviors can occur where a class is under-represented in the training data[31 ].
+
 -Clustering algorithms (K-means, Fuzzy, Hierarchical clustering) work very quick, fast and produce good results for non-noise images but for noise images it results in serious segmentation inaccuracies[31 ]. This can be achieved by using precise pre-processing algorithms (filtering, masking of the skull) before segmentation.
+
 -Neural networks perform no better in the field of noise and no need to presume any fundamental allocation of data, but the greatest drawback is the learning process[31 ].
+
 -BPN (Back Propogation Neural Network) node-increasing classifier provides fast and accurate classification that can be used effectively to segment high-precision MRI brain images, and the log sigmoid function is the best activation mechanism for medical image recognition applications[32 ].
--SVM can rank the brain image more accurately as normal or abnormal than the neural network SOM (Self-organizing maps)[32 ].
+
+-SVM can rank the brain image more accurately as normal or abnormal than the neural network SOM (Self-organizing maps)[32].
+
 -Hybrid approaches are concluded to be better than using only one method. For Hybrid Segmentation BPN Neural network, SVM, Fuzzy, K-means can be used.
+
 
 ### References  
 [1] Kekre, H. B., Tanuja K. Sarode., Saylee M. Gharge (2009):"Detection and Demarcation of Tumor using Vector Quantization in MRI images", IJEST, Vol: 1, No: 2, pp: 59-66.  
