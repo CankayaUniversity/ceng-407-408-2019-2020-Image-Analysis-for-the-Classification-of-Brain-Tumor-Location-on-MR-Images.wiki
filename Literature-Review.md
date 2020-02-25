@@ -3,7 +3,6 @@ In today’s world, after heart and lung diseases, cancer is the second biggest 
 
 **Keywords:** brain tumor, mr image, machine learning, image processing, artificial intelligence, deep learning
 
-
 ### Introduction
 MRI is also an advance procedure of image analysis which provides valuable knowledge about both the pathology of individual tissues. Through radiology it's often used to imagine the morphology of the bodies. The rather precise photographs of the skin are created in any way. MR Image is especially valuable in cognitive (cerebellum), cardiac, in addition to oncological (disease) imaging since it offers a much better distinction between certain various muscle tissues of the system compared to computational tomography (CT). MR Images is special than CT, which does not use radiation, yet correlates with quite an powerful magnetic area in the system with both the harmful magnetic properties of the hydrogen atoms in oil [1].
 
