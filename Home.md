@@ -28,7 +28,7 @@ During the past few years, brain tumor segmentation in Magnetic Resonance Imagin
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Software-Requirements-Specification)  
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/wiki/Software-Design-Document)
 * [407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4018761/Project.report.2-converted.4.pdf)
-* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4704290/408.Project.Report.1.-converted-converted.1.-converted.1.1.-converted.pdf)
+* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4704362/408.Project.Report.1.-converted-converted.1.-converted.1.1.1.pdf)
 * [407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4051355/Project_Presentation11.pptx)
 * [Project Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4565105/TestPlan.pdf)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4565106/UserManual.pdf)
