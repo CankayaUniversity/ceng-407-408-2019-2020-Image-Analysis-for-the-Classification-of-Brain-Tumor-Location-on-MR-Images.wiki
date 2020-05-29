@@ -32,4 +32,4 @@ During the past few years, brain tumor segmentation in Magnetic Resonance Imagin
 * [407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4051355/Project_Presentation11.pptx)
 * [Project Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4565105/TestPlan.pdf)
 * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4565106/UserManual.pdf)
-
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Image-Analysis-for-the-Classification-of-Brain-Tumor-Location-on-MR-Images/files/4704336/Project_Poster.pptx.pdf)
